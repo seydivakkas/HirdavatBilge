@@ -1,0 +1,2242 @@
+{
+  "benchmark_name": "HirdavatTR-Retrieval",
+  "evaluated_at_utc": "2026-12-13T15:40:45.478099+00:00",
+  "catalog_parts": 500,
+  "index_tarif_count": 3500,
+  "test_query_count": 1500,
+  "zero_leakage_verified": true,
+  "modes": {
+    "bm25": {
+      "overall": {
+        "n_queries": 1500,
+        "recall_at_1": 0.8293,
+        "recall_at_3": 0.962,
+        "recall_at_5": 0.986,
+        "recall_at_10": 0.9933,
+        "mrr_at_10": 0.8969,
+        "ndcg_at_10": 0.9212,
+        "avg_questions": 0.0,
+        "latency_mean_ms": 11.81,
+        "latency_p50_ms": 9.87,
+        "latency_p95_ms": 21.93
+      },
+      "by_kategori": {
+        "Conta ve sızdırmazlık elemanları": {
+          "n_queries": 150,
+          "recall_at_1": 0.9133,
+          "recall_at_3": 0.9933,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr_at_10": 0.9528,
+          "ndcg_at_10": 0.9649,
+          "avg_questions": 0.0,
+          "latency_mean_ms": 12.34,
+          "latency_p50_ms": 11.04,
+          "latency_p95_ms": 22.35
+        },
+        "Kapı ve pencere donanımları": {
+          "n_queries": 240,
+          "recall_at_1": 0.8125,
+          "recall_at_3": 0.95,
+          "recall_at_5": 0.975,
+          "recall_at_10": 0.9833,
+          "mrr_at_10": 0.8832,
+          "ndcg_at_10": 0.9085,
+          "avg_questions": 0.0,
+          "latency_mean_ms": 10.67,
+          "latency_p50_ms": 9.18,
+          "latency_p95_ms": 18.36
+        },
+        "Mobilya bağlantı elemanları": {
+          "n_queries": 300,
+          "recall_at_1": 0.8433,
+          "recall_at_3": 0.9833,
+          "recall_at_5": 0.99,
+          "recall_at_10": 0.9933,
+          "mrr_at_10": 0.9098,
+          "ndcg_at_10": 0.9312,
+          "avg_questions": 0.0,
+          "latency_mean_ms": 9.74,
+          "latency_p50_ms": 8.89,
+          "latency_p95_ms": 15.26
+        },
+        "Mobilya mekanizmaları": {
+          "n_queries": 210,
+          "recall_at_1": 0.7429,
+          "recall_at_3": 0.9143,
+          "recall_at_5": 0.9619,
+          "recall_at_10": 0.9905,
+          "mrr_at_10": 0.8346,
+          "ndcg_at_10": 0.8731,
+          "avg_questions": 0.0,
+          "latency_mean_ms": 12.71,
+          "latency_p50_ms": 10.95,
+          "latency_p95_ms": 24.08
+        },
+        "Musluk ve bağlantı parçaları": {
+          "n_queries": 300,
+          "recall_at_1": 0.7967,
+          "recall_at_3": 0.9467,
+          "recall_at_5": 0.99,
+          "recall_at_10": 0.9967,
+          "mrr_at_10": 0.8773,
+          "ndcg_at_10": 0.9073,
+          "avg_questions": 0.0,
+          "latency_mean_ms": 13.05,
+          "latency_p50_ms": 11.24,
+          "latency_p95_ms": 24.54
+        },
+        "Vida, somun ve sabitleme elemanları": {
+          "n_queries": 300,
+          "recall_at_1": 0.88,
+          "recall_at_3": 0.9833,
+          "recall_at_5": 0.9967,
+          "recall_at_10": 0.9967,
+          "mrr_at_10": 0.9302,
+          "ndcg_at_10": 0.9472,
+          "avg_questions": 0.0,
+          "latency_mean_ms": 12.65,
+          "latency_p50_ms": 11.34,
+          "latency_p95_ms": 21.42
+        }
+      },
+      "by_tarif_tipi": {
+        "gundelik_konusma": {
+          "n_queries": 500,
+          "recall_at_1": 0.786,
+          "recall_at_3": 0.938,
+          "recall_at_5": 0.974,
+          "recall_at_10": 0.984,
+          "mrr_at_10": 0.8665,
+          "ndcg_at_10": 0.896,
+          "avg_questions": 0.0,
+          "latency_mean_ms": 12.16,
+          "latency_p50_ms": 10.03,
+          "latency_p95_ms": 22.49
+        },
+        "problem_odakli": {
+          "n_queries": 500,
+          "recall_at_1": 0.81,
+          "recall_at_3": 0.966,
+          "recall_at_5": 0.988,
+          "recall_at_10": 0.996,
+          "mrr_at_10": 0.8884,
+          "ndcg_at_10": 0.9156,
+          "avg_questions": 0.0,
+          "latency_mean_ms": 12.19,
+          "latency_p50_ms": 10.16,
+          "latency_p95_ms": 22.74
+        },
+        "yanlis_hatirlama": {
+          "n_queries": 500,
+          "recall_at_1": 0.892,
+          "recall_at_3": 0.982,
+          "recall_at_5": 0.996,
+          "recall_at_10": 1.0,
+          "mrr_at_10": 0.9359,
+          "ndcg_at_10": 0.952,
+          "avg_questions": 0.0,
+          "latency_mean_ms": 11.08,
+          "latency_p50_ms": 8.98,
+          "latency_p95_ms": 20.43
+        }
+      },
+      "by_zorluk": {
+        "orta": {
+          "n_queries": 500,
+          "recall_at_1": 0.892,
+          "recall_at_3": 0.982,
+          "recall_at_5": 0.996,
+          "recall_at_10": 1.0,
+          "mrr_at_10": 0.9359,
+          "ndcg_at_10": 0.952,
+          "avg_questions": 0.0,
+          "latency_mean_ms": 11.08,
+          "latency_p50_ms": 8.98,
+          "latency_p95_ms": 20.43
+        },
+        "zor": {
+          "n_queries": 1000,
+          "recall_at_1": 0.798,
+          "recall_at_3": 0.952,
+          "recall_at_5": 0.981,
+          "recall_at_10": 0.99,
+          "mrr_at_10": 0.8774,
+          "ndcg_at_10": 0.9058,
+          "avg_questions": 0.0,
+          "latency_mean_ms": 12.18,
+          "latency_p50_ms": 10.12,
+          "latency_p95_ms": 22.54
+        }
+      },
+      "error_analysis": {
+        "top1_misses": 256,
+        "miss_is_confusable_pair_pct": 0.4102,
+        "miss_same_alt_kategori_pct": 0.5,
+        "miss_same_kategori_pct": 0.7617,
+        "sample_misses": [
+          {
+            "tarif_id": "CON-001-T08",
+            "tarif": "Su pompasının rakor ek yerinden basınçla damla damla kaçırıyor, oluğundaki siyah yuvarlak lastik yassılaşmış",
+            "tarif_tipi": "problem_odakli",
+            "gold_id": "CON-001",
+            "gold_ad": "O-ring conta (NBR kauçuk)",
+            "pred1_id": "VID-094",
+            "pred1_ad": "Çelik halat radansı",
+            "gold_rank": 4
+          },
+          {
+            "tarif_id": "CON-002-T08",
+            "tarif": "Çay makinesinin musluk gövdesinden kaynar su damlıyor, içindeki şeffaf yuvarlak lastik erimiş",
+            "tarif_tipi": "problem_odakli",
+            "gold_id": "CON-002",
+            "gold_ad": "Silikon O-ring conta",
+            "pred1_id": "CON-001",
+            "pred1_ad": "O-ring conta (NBR kauçuk)",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "CON-005-T09",
+            "tarif": "Usta standart yarım parmak ve üç çeyrek somunların içine giren şu klasik siyah kauçuk halkalardan var mı",
+            "tarif_tipi": "gundelik_konusma",
+            "gold_id": "CON-005",
+            "gold_ad": "EPDM düz kauçuk musluk contası",
+            "pred1_id": "CON-011",
+            "pred1_ad": "Duş hortumu contası (1/2 inç)",
+            "gold_rank": 3
+          },
+          {
+            "tarif_id": "CON-006-T08",
+            "tarif": "Lavabo altındaki sıcak su bağlantısı hafif terliyor, sıcağa dayanıklı şeffaf yumuşak düz halka arıyorum",
+            "tarif_tipi": "problem_odakli",
+            "gold_id": "CON-006",
+            "gold_ad": "Silikon düz şeffaf conta",
+            "pred1_id": "CON-002",
+            "pred1_ad": "Silikon O-ring conta",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "CON-007-T09",
+            "tarif": "Usta hani eski muslukların kafasını sökünce ucunda vidası olmayan, sadece bastırıp takılan kalın siyah lastik",
+            "tarif_tipi": "gundelik_konusma",
+            "gold_id": "CON-007",
+            "gold_ad": "Kör musluk contası",
+            "pred1_id": "CON-001",
+            "pred1_ad": "O-ring conta (NBR kauçuk)",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "CON-008-T08",
+            "tarif": "Klasik musluk kapatınca sızdırıyor, içini açtım ortasından vida geçen kalın lastik tamamen erimiş",
+            "tarif_tipi": "problem_odakli",
+            "gold_id": "CON-008",
+            "gold_ad": "Delikli musluk salmastra contası",
+            "pred1_id": "CON-007",
+            "pred1_ad": "Kör musluk contası",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "CON-011-T08",
+            "tarif": "Yeni aldığım el duşunu hortuma taktım ama bağlantı yerinden su fışkırıyor, içine koyacak 1/2 halka lazım",
+            "tarif_tipi": "problem_odakli",
+            "gold_id": "CON-011",
+            "gold_ad": "Duş hortumu contası (1/2 inç)",
+            "pred1_id": "MUS-015",
+            "pred1_ad": "Duş başlığı askısı",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "CON-013-T10",
+            "tarif": "Bakır sızdırmazlık pulu veya yağ tapası bakır halkası diye hatırlıyorum",
+            "tarif_tipi": "yanlis_hatirlama",
+            "gold_id": "CON-013",
+            "gold_ad": "Bakır ezme pul conta",
+            "pred1_id": "CON-014",
+            "pred1_ad": "Alüminyum ezme conta",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "CON-017-T09",
+            "tarif": "Usta şu daire su saatlerinin iki tarafındaki pirinç bağlantılara takılan kalın contalardan iki tane versene",
+            "tarif_tipi": "gundelik_konusma",
+            "gold_id": "CON-017",
+            "gold_ad": "Su sayacı rekor contası",
+            "pred1_id": "MUS-056",
+            "pred1_ad": "Redüksiyon nipel",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "CON-018-T08",
+            "tarif": "Lavabo altındaki metal tahliye borusunun ek yerinden su kaçıyor, boruyu saran eğimli sıkıştırma lastiği bozulmuş",
+            "tarif_tipi": "problem_odakli",
+            "gold_id": "CON-018",
+            "gold_ad": "Konik sıkma conta",
+            "pred1_id": "CON-049",
+            "pred1_ad": "Lavabo sifonu konik contası",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "CON-022-T09",
+            "tarif": "Usta yapışkanlı değil de direkt pimapenin kendi oluğuna tırnağıyla oturan siyah pencere lastiğinden kaç metre lazım",
+            "tarif_tipi": "gundelik_konusma",
+            "gold_id": "CON-022",
+            "gold_ad": "PVC pencere kanat contası",
+            "pred1_id": "CON-021",
+            "pred1_ad": "Kendinden yapışkanlı P profil kapı fitili",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "CON-026-T09",
+            "tarif": "Usta hani apartman kapılarının en altında duran, üstü metal çıtalı altı sık kıllı vidalı fırça var ya ondan",
+            "tarif_tipi": "gundelik_konusma",
+            "gold_id": "CON-026",
+            "gold_ad": "Vidalı alüminyum gövdeli kapı altı fırçası",
+            "pred1_id": "CON-025",
+            "pred1_ad": "Kendinden yapışkanlı kapı altı fırça bandı",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "CON-045-T09",
+            "tarif": "Usta hani komple şamandıra almadan sadece kafasının içine takılan o bozuk para kadar siyah lastik zar var ya ondan",
+            "tarif_tipi": "gundelik_konusma",
+            "gold_id": "CON-045",
+            "gold_ad": "Şamandıra (flatör) diyafram lastiği",
+            "pred1_id": "CON-001",
+            "pred1_ad": "O-ring conta (NBR kauçuk)",
+            "gold_rank": 3
+          },
+          {
+            "tarif_id": "KAP-001-T09",
+            "tarif": "İki yaprağı düz, ortadan milli, kapıyla kasa arasına vidalanan en klasik metal parça hangisi?",
+            "tarif_tipi": "gundelik_konusma",
+            "gold_id": "KAP-001",
+            "gold_ad": "Yaprak menteşe",
+            "pred1_id": "KAP-020",
+            "pred1_ad": "Çelik kapı monoblok kilidi",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "KAP-001-T10",
+            "tarif": "Eski tip klasik ahşap kapı menteşesi gerekiyor, oyma yuvasına oturan modelden.",
+            "tarif_tipi": "yanlis_hatirlama",
+            "gold_id": "KAP-001",
+            "gold_ad": "Yaprak menteşe",
+            "pred1_id": "KAP-002",
+            "pred1_ad": "Kelebek menteşe",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "KAP-002-T09",
+            "tarif": "Biri büyük biri küçük kanatlı, kapanınca küçük kanat büyüğün içine oturan o ince metal şeyin adı ne?",
+            "tarif_tipi": "gundelik_konusma",
+            "gold_id": "KAP-002",
+            "gold_ad": "Kelebek menteşe",
+            "pred1_id": "KAP-074",
+            "pred1_ad": "Gömme kapı sürgüsü",
+            "gold_rank": null
+          },
+          {
+            "tarif_id": "KAP-003-T09",
+            "tarif": "Ortasındaki dönen boruda yuvarlak rulman halkaları görünen kalın paslanmaz kapı bağlantısı neydi?",
+            "tarif_tipi": "gundelik_konusma",
+            "gold_id": "KAP-003",
+            "gold_ad": "Bilyalı kapı menteşesi",
+            "pred1_id": "MUS-063",
+            "pred1_ad": "Tesisat rakoru",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "KAP-003-T10",
+            "tarif": "Yoğun kullanılan ofis kapısı için ağır tip yaprak menteşe alacağım.",
+            "tarif_tipi": "yanlis_hatirlama",
+            "gold_id": "KAP-003",
+            "gold_ad": "Bilyalı kapı menteşesi",
+            "pred1_id": "KAP-008",
+            "pred1_ad": "PVC kapı 3D menteşesi",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "KAP-004-T08",
+            "tarif": "Oda kapısının kenarındaki yuvarlak tüp şeklindeki geçmeli bağlantı gevşedi, kapı yere sürtüyor.",
+            "tarif_tipi": "problem_odakli",
+            "gold_id": "KAP-004",
+            "gold_ad": "Kovanlı menteşe",
+            "pred1_id": "CON-024",
+            "pred1_ad": "Ahşap oda kapısı geçmeli fitili",
+            "gold_rank": 3
+          },
+          {
+            "tarif_id": "KAP-005-T09",
+            "tarif": "Üstünde vida deliği bulunmayan, direkt demir direğe kaynatılan erkekli dişili yuvarlak çelik parça ne?",
+            "tarif_tipi": "gundelik_konusma",
+            "gold_id": "KAP-005",
+            "gold_ad": "Kaynaklı demir kapı menteşesi",
+            "pred1_id": "MUS-023",
+            "pred1_ad": "Uzatma fleks hortumu",
+            "gold_rank": 6
+          }
+        ]
+      }
+    },
+    "bm25_ig_attr": {
+      "overall": {
+        "n_queries": 1500,
+        "recall_at_1": 0.8687,
+        "recall_at_3": 0.966,
+        "recall_at_5": 0.9893,
+        "recall_at_10": 0.994,
+        "mrr_at_10": 0.9187,
+        "ndcg_at_10": 0.9376,
+        "avg_questions": 0.42,
+        "latency_mean_ms": 10.16,
+        "latency_p50_ms": 8.92,
+        "latency_p95_ms": 17.6
+      },
+      "by_kategori": {
+        "Conta ve sızdırmazlık elemanları": {
+          "n_queries": 150,
+          "recall_at_1": 0.9467,
+          "recall_at_3": 0.9933,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr_at_10": 0.9706,
+          "ndcg_at_10": 0.9781,
+          "avg_questions": 0.573,
+          "latency_mean_ms": 10.29,
+          "latency_p50_ms": 9.14,
+          "latency_p95_ms": 16.65
+        },
+        "Kapı ve pencere donanımları": {
+          "n_queries": 240,
+          "recall_at_1": 0.8542,
+          "recall_at_3": 0.9583,
+          "recall_at_5": 0.9792,
+          "recall_at_10": 0.9833,
+          "mrr_at_10": 0.9069,
+          "ndcg_at_10": 0.9262,
+          "avg_questions": 0.371,
+          "latency_mean_ms": 10.56,
+          "latency_p50_ms": 9.05,
+          "latency_p95_ms": 18.54
+        },
+        "Mobilya bağlantı elemanları": {
+          "n_queries": 300,
+          "recall_at_1": 0.8767,
+          "recall_at_3": 0.9833,
+          "recall_at_5": 0.99,
+          "recall_at_10": 0.9933,
+          "mrr_at_10": 0.9265,
+          "ndcg_at_10": 0.9435,
+          "avg_questions": 0.427,
+          "latency_mean_ms": 8.62,
+          "latency_p50_ms": 8.64,
+          "latency_p95_ms": 9.86
+        },
+        "Mobilya mekanizmaları": {
+          "n_queries": 210,
+          "recall_at_1": 0.781,
+          "recall_at_3": 0.919,
+          "recall_at_5": 0.9714,
+          "recall_at_10": 0.9905,
+          "mrr_at_10": 0.8561,
+          "ndcg_at_10": 0.8892,
+          "avg_questions": 0.286,
+          "latency_mean_ms": 8.61,
+          "latency_p50_ms": 8.48,
+          "latency_p95_ms": 10.05
+        },
+        "Musluk ve bağlantı parçaları": {
+          "n_queries": 300,
+          "recall_at_1": 0.8467,
+          "recall_at_3": 0.9533,
+          "recall_at_5": 0.9967,
+          "recall_at_10": 0.9967,
+          "mrr_at_10": 0.905,
+          "ndcg_at_10": 0.928,
+          "avg_questions": 0.427,
+          "latency_mean_ms": 8.69,
+          "latency_p50_ms": 8.58,
+          "latency_p95_ms": 10.17
+        },
+        "Vida, somun ve sabitleme elemanları": {
+          "n_queries": 300,
+          "recall_at_1": 0.9167,
+          "recall_at_3": 0.9867,
+          "recall_at_5": 0.9967,
+          "recall_at_10": 1.0,
+          "mrr_at_10": 0.9521,
+          "ndcg_at_10": 0.9643,
+          "avg_questions": 0.463,
+          "latency_mean_ms": 13.89,
+          "latency_p50_ms": 12.13,
+          "latency_p95_ms": 25.95
+        }
+      },
+      "by_tarif_tipi": {
+        "gundelik_konusma": {
+          "n_queries": 500,
+          "recall_at_1": 0.828,
+          "recall_at_3": 0.942,
+          "recall_at_5": 0.98,
+          "recall_at_10": 0.986,
+          "mrr_at_10": 0.8895,
+          "ndcg_at_10": 0.9136,
+          "avg_questions": 0.384,
+          "latency_mean_ms": 10.43,
+          "latency_p50_ms": 9.19,
+          "latency_p95_ms": 17.61
+        },
+        "problem_odakli": {
+          "n_queries": 500,
+          "recall_at_1": 0.858,
+          "recall_at_3": 0.97,
+          "recall_at_5": 0.99,
+          "recall_at_10": 0.996,
+          "mrr_at_10": 0.9147,
+          "ndcg_at_10": 0.9352,
+          "avg_questions": 0.444,
+          "latency_mean_ms": 10.55,
+          "latency_p50_ms": 9.14,
+          "latency_p95_ms": 18.32
+        },
+        "yanlis_hatirlama": {
+          "n_queries": 500,
+          "recall_at_1": 0.92,
+          "recall_at_3": 0.986,
+          "recall_at_5": 0.998,
+          "recall_at_10": 1.0,
+          "mrr_at_10": 0.9521,
+          "ndcg_at_10": 0.9642,
+          "avg_questions": 0.432,
+          "latency_mean_ms": 9.51,
+          "latency_p50_ms": 8.08,
+          "latency_p95_ms": 17.27
+        }
+      },
+      "by_zorluk": {
+        "orta": {
+          "n_queries": 500,
+          "recall_at_1": 0.92,
+          "recall_at_3": 0.986,
+          "recall_at_5": 0.998,
+          "recall_at_10": 1.0,
+          "mrr_at_10": 0.9521,
+          "ndcg_at_10": 0.9642,
+          "avg_questions": 0.432,
+          "latency_mean_ms": 9.51,
+          "latency_p50_ms": 8.08,
+          "latency_p95_ms": 17.27
+        },
+        "zor": {
+          "n_queries": 1000,
+          "recall_at_1": 0.843,
+          "recall_at_3": 0.956,
+          "recall_at_5": 0.985,
+          "recall_at_10": 0.991,
+          "mrr_at_10": 0.9021,
+          "ndcg_at_10": 0.9244,
+          "avg_questions": 0.414,
+          "latency_mean_ms": 10.49,
+          "latency_p50_ms": 9.16,
+          "latency_p95_ms": 18.15
+        }
+      },
+      "error_analysis": {
+        "top1_misses": 197,
+        "miss_is_confusable_pair_pct": 0.401,
+        "miss_same_alt_kategori_pct": 0.4975,
+        "miss_same_kategori_pct": 0.7665,
+        "sample_misses": [
+          {
+            "tarif_id": "CON-001-T08",
+            "tarif": "Su pompasının rakor ek yerinden basınçla damla damla kaçırıyor, oluğundaki siyah yuvarlak lastik yassılaşmış",
+            "tarif_tipi": "problem_odakli",
+            "gold_id": "CON-001",
+            "gold_ad": "O-ring conta (NBR kauçuk)",
+            "pred1_id": "VID-094",
+            "pred1_ad": "Çelik halat radansı",
+            "gold_rank": 4
+          },
+          {
+            "tarif_id": "CON-002-T08",
+            "tarif": "Çay makinesinin musluk gövdesinden kaynar su damlıyor, içindeki şeffaf yuvarlak lastik erimiş",
+            "tarif_tipi": "problem_odakli",
+            "gold_id": "CON-002",
+            "gold_ad": "Silikon O-ring conta",
+            "pred1_id": "CON-001",
+            "pred1_ad": "O-ring conta (NBR kauçuk)",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "CON-005-T09",
+            "tarif": "Usta standart yarım parmak ve üç çeyrek somunların içine giren şu klasik siyah kauçuk halkalardan var mı",
+            "tarif_tipi": "gundelik_konusma",
+            "gold_id": "CON-005",
+            "gold_ad": "EPDM düz kauçuk musluk contası",
+            "pred1_id": "CON-011",
+            "pred1_ad": "Duş hortumu contası (1/2 inç)",
+            "gold_rank": 3
+          },
+          {
+            "tarif_id": "CON-006-T08",
+            "tarif": "Lavabo altındaki sıcak su bağlantısı hafif terliyor, sıcağa dayanıklı şeffaf yumuşak düz halka arıyorum",
+            "tarif_tipi": "problem_odakli",
+            "gold_id": "CON-006",
+            "gold_ad": "Silikon düz şeffaf conta",
+            "pred1_id": "CON-002",
+            "pred1_ad": "Silikon O-ring conta",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "CON-007-T09",
+            "tarif": "Usta hani eski muslukların kafasını sökünce ucunda vidası olmayan, sadece bastırıp takılan kalın siyah lastik",
+            "tarif_tipi": "gundelik_konusma",
+            "gold_id": "CON-007",
+            "gold_ad": "Kör musluk contası",
+            "pred1_id": "CON-001",
+            "pred1_ad": "O-ring conta (NBR kauçuk)",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "CON-008-T08",
+            "tarif": "Klasik musluk kapatınca sızdırıyor, içini açtım ortasından vida geçen kalın lastik tamamen erimiş",
+            "tarif_tipi": "problem_odakli",
+            "gold_id": "CON-008",
+            "gold_ad": "Delikli musluk salmastra contası",
+            "pred1_id": "CON-007",
+            "pred1_ad": "Kör musluk contası",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "CON-011-T08",
+            "tarif": "Yeni aldığım el duşunu hortuma taktım ama bağlantı yerinden su fışkırıyor, içine koyacak 1/2 halka lazım",
+            "tarif_tipi": "problem_odakli",
+            "gold_id": "CON-011",
+            "gold_ad": "Duş hortumu contası (1/2 inç)",
+            "pred1_id": "MUS-015",
+            "pred1_ad": "Duş başlığı askısı",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "CON-013-T10",
+            "tarif": "Bakır sızdırmazlık pulu veya yağ tapası bakır halkası diye hatırlıyorum",
+            "tarif_tipi": "yanlis_hatirlama",
+            "gold_id": "CON-013",
+            "gold_ad": "Bakır ezme pul conta",
+            "pred1_id": "CON-014",
+            "pred1_ad": "Alüminyum ezme conta",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "KAP-001-T09",
+            "tarif": "İki yaprağı düz, ortadan milli, kapıyla kasa arasına vidalanan en klasik metal parça hangisi?",
+            "tarif_tipi": "gundelik_konusma",
+            "gold_id": "KAP-001",
+            "gold_ad": "Yaprak menteşe",
+            "pred1_id": "KAP-020",
+            "pred1_ad": "Çelik kapı monoblok kilidi",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "KAP-001-T10",
+            "tarif": "Eski tip klasik ahşap kapı menteşesi gerekiyor, oyma yuvasına oturan modelden.",
+            "tarif_tipi": "yanlis_hatirlama",
+            "gold_id": "KAP-001",
+            "gold_ad": "Yaprak menteşe",
+            "pred1_id": "KAP-002",
+            "pred1_ad": "Kelebek menteşe",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "KAP-002-T09",
+            "tarif": "Biri büyük biri küçük kanatlı, kapanınca küçük kanat büyüğün içine oturan o ince metal şeyin adı ne?",
+            "tarif_tipi": "gundelik_konusma",
+            "gold_id": "KAP-002",
+            "gold_ad": "Kelebek menteşe",
+            "pred1_id": "KAP-074",
+            "pred1_ad": "Gömme kapı sürgüsü",
+            "gold_rank": null
+          },
+          {
+            "tarif_id": "KAP-003-T09",
+            "tarif": "Ortasındaki dönen boruda yuvarlak rulman halkaları görünen kalın paslanmaz kapı bağlantısı neydi?",
+            "tarif_tipi": "gundelik_konusma",
+            "gold_id": "KAP-003",
+            "gold_ad": "Bilyalı kapı menteşesi",
+            "pred1_id": "MUS-063",
+            "pred1_ad": "Tesisat rakoru",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "KAP-004-T08",
+            "tarif": "Oda kapısının kenarındaki yuvarlak tüp şeklindeki geçmeli bağlantı gevşedi, kapı yere sürtüyor.",
+            "tarif_tipi": "problem_odakli",
+            "gold_id": "KAP-004",
+            "gold_ad": "Kovanlı menteşe",
+            "pred1_id": "CON-024",
+            "pred1_ad": "Ahşap oda kapısı geçmeli fitili",
+            "gold_rank": 3
+          },
+          {
+            "tarif_id": "KAP-005-T09",
+            "tarif": "Üstünde vida deliği bulunmayan, direkt demir direğe kaynatılan erkekli dişili yuvarlak çelik parça ne?",
+            "tarif_tipi": "gundelik_konusma",
+            "gold_id": "KAP-005",
+            "gold_ad": "Kaynaklı demir kapı menteşesi",
+            "pred1_id": "MOB-009",
+            "pred1_ad": "Modül birleştirme vidası",
+            "gold_rank": 5
+          },
+          {
+            "tarif_id": "KAP-006-T09",
+            "tarif": "Kapı açılınca ortasında mafsallı kolları açılan ama kapanınca tamamen saklanan o şık bağlantı parçası ne?",
+            "tarif_tipi": "gundelik_konusma",
+            "gold_id": "KAP-006",
+            "gold_ad": "Gizli kapı menteşesi",
+            "pred1_id": "MEK-007",
+            "pred1_ad": "165 derece geniş açılı tas menteşe",
+            "gold_rank": null
+          },
+          {
+            "tarif_id": "KAP-011-T08",
+            "tarif": "Pencere kanadını üstten tutan bağlantının içindeki ince çelik çubuk düştü, sadece o çubuğu alacağım.",
+            "tarif_tipi": "problem_odakli",
+            "gold_id": "KAP-011",
+            "gold_ad": "Menteşe pimi",
+            "pred1_id": "KAP-052",
+            "pred1_ad": "Çift açılım makası",
+            "gold_rank": 4
+          },
+          {
+            "tarif_id": "KAP-012-T08",
+            "tarif": "Kapım yere sürtüyor, bağlantıyı sökmeden sadece kapıyı kaldırıp milin üstüne geçireceğim yükseltici halka lazım.",
+            "tarif_tipi": "problem_odakli",
+            "gold_id": "KAP-012",
+            "gold_ad": "Menteşe yükseltme pulu",
+            "pred1_id": "KAP-010",
+            "pred1_ad": "Ayrılabilir bayrak menteşe",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "KAP-016-T10",
+            "tarif": "Duşakabin cam kapısı için cam-cam menteşe alacağım.",
+            "tarif_tipi": "yanlis_hatirlama",
+            "gold_id": "KAP-016",
+            "gold_ad": "Cam kapı menteşesi",
+            "pred1_id": "CON-047",
+            "pred1_ad": "Duşakabin mıknatıslı kapı fitili",
+            "gold_rank": 3
+          },
+          {
+            "tarif_id": "KAP-017-T08",
+            "tarif": "Oda kapısının dili basınca geri çıkmıyor, kapının içine gömülü olan kilit mekanizmasını yenilemek istiyorum.",
+            "tarif_tipi": "problem_odakli",
+            "gold_id": "KAP-017",
+            "gold_ad": "Oda kapısı gömme kilidi",
+            "pred1_id": "KAP-023",
+            "pred1_ad": "Trajlı kapı kilidi",
+            "gold_rank": 3
+          },
+          {
+            "tarif_id": "KAP-017-T09",
+            "tarif": "Basit uzun anahtarla kilitlenen, üstte kapı kolu kare deliği altta anahtar deliği olan standart iç kapı kutusu hangisi?",
+            "tarif_tipi": "gundelik_konusma",
+            "gold_id": "KAP-017",
+            "gold_ad": "Oda kapısı gömme kilidi",
+            "pred1_id": "KAP-039",
+            "pred1_ad": "Kapı kolu rozeti",
+            "gold_rank": 4
+          }
+        ]
+      }
+    },
+    "bm25_ig": {
+      "overall": {
+        "n_queries": 1500,
+        "recall_at_1": 0.8827,
+        "recall_at_3": 0.966,
+        "recall_at_5": 0.9893,
+        "recall_at_10": 0.994,
+        "mrr_at_10": 0.926,
+        "ndcg_at_10": 0.943,
+        "avg_questions": 0.646,
+        "latency_mean_ms": 10.91,
+        "latency_p50_ms": 9.35,
+        "latency_p95_ms": 19.42
+      },
+      "by_kategori": {
+        "Conta ve sızdırmazlık elemanları": {
+          "n_queries": 150,
+          "recall_at_1": 0.9533,
+          "recall_at_3": 0.9933,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr_at_10": 0.9739,
+          "ndcg_at_10": 0.9806,
+          "avg_questions": 0.873,
+          "latency_mean_ms": 12.14,
+          "latency_p50_ms": 10.6,
+          "latency_p95_ms": 21.32
+        },
+        "Kapı ve pencere donanımları": {
+          "n_queries": 240,
+          "recall_at_1": 0.8625,
+          "recall_at_3": 0.9583,
+          "recall_at_5": 0.9792,
+          "recall_at_10": 0.9833,
+          "mrr_at_10": 0.9118,
+          "ndcg_at_10": 0.9298,
+          "avg_questions": 0.525,
+          "latency_mean_ms": 10.56,
+          "latency_p50_ms": 9.23,
+          "latency_p95_ms": 16.21
+        },
+        "Mobilya bağlantı elemanları": {
+          "n_queries": 300,
+          "recall_at_1": 0.89,
+          "recall_at_3": 0.9833,
+          "recall_at_5": 0.99,
+          "recall_at_10": 0.9933,
+          "mrr_at_10": 0.9331,
+          "ndcg_at_10": 0.9484,
+          "avg_questions": 0.583,
+          "latency_mean_ms": 11.31,
+          "latency_p50_ms": 9.43,
+          "latency_p95_ms": 21.42
+        },
+        "Mobilya mekanizmaları": {
+          "n_queries": 210,
+          "recall_at_1": 0.8048,
+          "recall_at_3": 0.919,
+          "recall_at_5": 0.9714,
+          "recall_at_10": 0.9905,
+          "mrr_at_10": 0.868,
+          "ndcg_at_10": 0.898,
+          "avg_questions": 0.629,
+          "latency_mean_ms": 9.63,
+          "latency_p50_ms": 8.75,
+          "latency_p95_ms": 15.68
+        },
+        "Musluk ve bağlantı parçaları": {
+          "n_queries": 300,
+          "recall_at_1": 0.8567,
+          "recall_at_3": 0.9533,
+          "recall_at_5": 0.9967,
+          "recall_at_10": 0.9967,
+          "mrr_at_10": 0.9106,
+          "ndcg_at_10": 0.9321,
+          "avg_questions": 0.633,
+          "latency_mean_ms": 11.32,
+          "latency_p50_ms": 9.59,
+          "latency_p95_ms": 20.35
+        },
+        "Vida, somun ve sabitleme elemanları": {
+          "n_queries": 300,
+          "recall_at_1": 0.9367,
+          "recall_at_3": 0.9867,
+          "recall_at_5": 0.9967,
+          "recall_at_10": 1.0,
+          "mrr_at_10": 0.9621,
+          "ndcg_at_10": 0.9716,
+          "avg_questions": 0.717,
+          "latency_mean_ms": 10.69,
+          "latency_p50_ms": 9.19,
+          "latency_p95_ms": 17.18
+        }
+      },
+      "by_tarif_tipi": {
+        "gundelik_konusma": {
+          "n_queries": 500,
+          "recall_at_1": 0.84,
+          "recall_at_3": 0.942,
+          "recall_at_5": 0.98,
+          "recall_at_10": 0.986,
+          "mrr_at_10": 0.8955,
+          "ndcg_at_10": 0.918,
+          "avg_questions": 0.622,
+          "latency_mean_ms": 11.27,
+          "latency_p50_ms": 9.65,
+          "latency_p95_ms": 19.43
+        },
+        "problem_odakli": {
+          "n_queries": 500,
+          "recall_at_1": 0.878,
+          "recall_at_3": 0.97,
+          "recall_at_5": 0.99,
+          "recall_at_10": 0.996,
+          "mrr_at_10": 0.925,
+          "ndcg_at_10": 0.9428,
+          "avg_questions": 0.674,
+          "latency_mean_ms": 11.39,
+          "latency_p50_ms": 9.55,
+          "latency_p95_ms": 20.71
+        },
+        "yanlis_hatirlama": {
+          "n_queries": 500,
+          "recall_at_1": 0.93,
+          "recall_at_3": 0.986,
+          "recall_at_5": 0.998,
+          "recall_at_10": 1.0,
+          "mrr_at_10": 0.9574,
+          "ndcg_at_10": 0.9681,
+          "avg_questions": 0.642,
+          "latency_mean_ms": 10.08,
+          "latency_p50_ms": 8.47,
+          "latency_p95_ms": 17.79
+        }
+      },
+      "by_zorluk": {
+        "orta": {
+          "n_queries": 500,
+          "recall_at_1": 0.93,
+          "recall_at_3": 0.986,
+          "recall_at_5": 0.998,
+          "recall_at_10": 1.0,
+          "mrr_at_10": 0.9574,
+          "ndcg_at_10": 0.9681,
+          "avg_questions": 0.642,
+          "latency_mean_ms": 10.08,
+          "latency_p50_ms": 8.47,
+          "latency_p95_ms": 17.79
+        },
+        "zor": {
+          "n_queries": 1000,
+          "recall_at_1": 0.859,
+          "recall_at_3": 0.956,
+          "recall_at_5": 0.985,
+          "recall_at_10": 0.991,
+          "mrr_at_10": 0.9102,
+          "ndcg_at_10": 0.9304,
+          "avg_questions": 0.648,
+          "latency_mean_ms": 11.33,
+          "latency_p50_ms": 9.6,
+          "latency_p95_ms": 20.26
+        }
+      },
+      "error_analysis": {
+        "top1_misses": 176,
+        "miss_is_confusable_pair_pct": 0.3409,
+        "miss_same_alt_kategori_pct": 0.4432,
+        "miss_same_kategori_pct": 0.7386,
+        "sample_misses": [
+          {
+            "tarif_id": "CON-001-T08",
+            "tarif": "Su pompasının rakor ek yerinden basınçla damla damla kaçırıyor, oluğundaki siyah yuvarlak lastik yassılaşmış",
+            "tarif_tipi": "problem_odakli",
+            "gold_id": "CON-001",
+            "gold_ad": "O-ring conta (NBR kauçuk)",
+            "pred1_id": "VID-094",
+            "pred1_ad": "Çelik halat radansı",
+            "gold_rank": 4
+          },
+          {
+            "tarif_id": "CON-002-T08",
+            "tarif": "Çay makinesinin musluk gövdesinden kaynar su damlıyor, içindeki şeffaf yuvarlak lastik erimiş",
+            "tarif_tipi": "problem_odakli",
+            "gold_id": "CON-002",
+            "gold_ad": "Silikon O-ring conta",
+            "pred1_id": "CON-001",
+            "pred1_ad": "O-ring conta (NBR kauçuk)",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "CON-005-T09",
+            "tarif": "Usta standart yarım parmak ve üç çeyrek somunların içine giren şu klasik siyah kauçuk halkalardan var mı",
+            "tarif_tipi": "gundelik_konusma",
+            "gold_id": "CON-005",
+            "gold_ad": "EPDM düz kauçuk musluk contası",
+            "pred1_id": "CON-011",
+            "pred1_ad": "Duş hortumu contası (1/2 inç)",
+            "gold_rank": 3
+          },
+          {
+            "tarif_id": "CON-006-T08",
+            "tarif": "Lavabo altındaki sıcak su bağlantısı hafif terliyor, sıcağa dayanıklı şeffaf yumuşak düz halka arıyorum",
+            "tarif_tipi": "problem_odakli",
+            "gold_id": "CON-006",
+            "gold_ad": "Silikon düz şeffaf conta",
+            "pred1_id": "CON-002",
+            "pred1_ad": "Silikon O-ring conta",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "CON-007-T09",
+            "tarif": "Usta hani eski muslukların kafasını sökünce ucunda vidası olmayan, sadece bastırıp takılan kalın siyah lastik",
+            "tarif_tipi": "gundelik_konusma",
+            "gold_id": "CON-007",
+            "gold_ad": "Kör musluk contası",
+            "pred1_id": "CON-001",
+            "pred1_ad": "O-ring conta (NBR kauçuk)",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "CON-008-T08",
+            "tarif": "Klasik musluk kapatınca sızdırıyor, içini açtım ortasından vida geçen kalın lastik tamamen erimiş",
+            "tarif_tipi": "problem_odakli",
+            "gold_id": "CON-008",
+            "gold_ad": "Delikli musluk salmastra contası",
+            "pred1_id": "CON-007",
+            "pred1_ad": "Kör musluk contası",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "CON-011-T08",
+            "tarif": "Yeni aldığım el duşunu hortuma taktım ama bağlantı yerinden su fışkırıyor, içine koyacak 1/2 halka lazım",
+            "tarif_tipi": "problem_odakli",
+            "gold_id": "CON-011",
+            "gold_ad": "Duş hortumu contası (1/2 inç)",
+            "pred1_id": "MUS-015",
+            "pred1_ad": "Duş başlığı askısı",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "KAP-001-T09",
+            "tarif": "İki yaprağı düz, ortadan milli, kapıyla kasa arasına vidalanan en klasik metal parça hangisi?",
+            "tarif_tipi": "gundelik_konusma",
+            "gold_id": "KAP-001",
+            "gold_ad": "Yaprak menteşe",
+            "pred1_id": "KAP-020",
+            "pred1_ad": "Çelik kapı monoblok kilidi",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "KAP-001-T10",
+            "tarif": "Eski tip klasik ahşap kapı menteşesi gerekiyor, oyma yuvasına oturan modelden.",
+            "tarif_tipi": "yanlis_hatirlama",
+            "gold_id": "KAP-001",
+            "gold_ad": "Yaprak menteşe",
+            "pred1_id": "KAP-002",
+            "pred1_ad": "Kelebek menteşe",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "KAP-002-T09",
+            "tarif": "Biri büyük biri küçük kanatlı, kapanınca küçük kanat büyüğün içine oturan o ince metal şeyin adı ne?",
+            "tarif_tipi": "gundelik_konusma",
+            "gold_id": "KAP-002",
+            "gold_ad": "Kelebek menteşe",
+            "pred1_id": "KAP-074",
+            "pred1_ad": "Gömme kapı sürgüsü",
+            "gold_rank": null
+          },
+          {
+            "tarif_id": "KAP-003-T09",
+            "tarif": "Ortasındaki dönen boruda yuvarlak rulman halkaları görünen kalın paslanmaz kapı bağlantısı neydi?",
+            "tarif_tipi": "gundelik_konusma",
+            "gold_id": "KAP-003",
+            "gold_ad": "Bilyalı kapı menteşesi",
+            "pred1_id": "MUS-063",
+            "pred1_ad": "Tesisat rakoru",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "KAP-004-T08",
+            "tarif": "Oda kapısının kenarındaki yuvarlak tüp şeklindeki geçmeli bağlantı gevşedi, kapı yere sürtüyor.",
+            "tarif_tipi": "problem_odakli",
+            "gold_id": "KAP-004",
+            "gold_ad": "Kovanlı menteşe",
+            "pred1_id": "CON-024",
+            "pred1_ad": "Ahşap oda kapısı geçmeli fitili",
+            "gold_rank": 3
+          },
+          {
+            "tarif_id": "KAP-005-T09",
+            "tarif": "Üstünde vida deliği bulunmayan, direkt demir direğe kaynatılan erkekli dişili yuvarlak çelik parça ne?",
+            "tarif_tipi": "gundelik_konusma",
+            "gold_id": "KAP-005",
+            "gold_ad": "Kaynaklı demir kapı menteşesi",
+            "pred1_id": "MOB-009",
+            "pred1_ad": "Modül birleştirme vidası",
+            "gold_rank": 5
+          },
+          {
+            "tarif_id": "KAP-006-T09",
+            "tarif": "Kapı açılınca ortasında mafsallı kolları açılan ama kapanınca tamamen saklanan o şık bağlantı parçası ne?",
+            "tarif_tipi": "gundelik_konusma",
+            "gold_id": "KAP-006",
+            "gold_ad": "Gizli kapı menteşesi",
+            "pred1_id": "MEK-007",
+            "pred1_ad": "165 derece geniş açılı tas menteşe",
+            "gold_rank": null
+          },
+          {
+            "tarif_id": "KAP-011-T08",
+            "tarif": "Pencere kanadını üstten tutan bağlantının içindeki ince çelik çubuk düştü, sadece o çubuğu alacağım.",
+            "tarif_tipi": "problem_odakli",
+            "gold_id": "KAP-011",
+            "gold_ad": "Menteşe pimi",
+            "pred1_id": "KAP-052",
+            "pred1_ad": "Çift açılım makası",
+            "gold_rank": 4
+          },
+          {
+            "tarif_id": "KAP-012-T08",
+            "tarif": "Kapım yere sürtüyor, bağlantıyı sökmeden sadece kapıyı kaldırıp milin üstüne geçireceğim yükseltici halka lazım.",
+            "tarif_tipi": "problem_odakli",
+            "gold_id": "KAP-012",
+            "gold_ad": "Menteşe yükseltme pulu",
+            "pred1_id": "KAP-010",
+            "pred1_ad": "Ayrılabilir bayrak menteşe",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "KAP-016-T10",
+            "tarif": "Duşakabin cam kapısı için cam-cam menteşe alacağım.",
+            "tarif_tipi": "yanlis_hatirlama",
+            "gold_id": "KAP-016",
+            "gold_ad": "Cam kapı menteşesi",
+            "pred1_id": "CON-047",
+            "pred1_ad": "Duşakabin mıknatıslı kapı fitili",
+            "gold_rank": 3
+          },
+          {
+            "tarif_id": "KAP-017-T08",
+            "tarif": "Oda kapısının dili basınca geri çıkmıyor, kapının içine gömülü olan kilit mekanizmasını yenilemek istiyorum.",
+            "tarif_tipi": "problem_odakli",
+            "gold_id": "KAP-017",
+            "gold_ad": "Oda kapısı gömme kilidi",
+            "pred1_id": "KAP-023",
+            "pred1_ad": "Trajlı kapı kilidi",
+            "gold_rank": 3
+          },
+          {
+            "tarif_id": "KAP-017-T09",
+            "tarif": "Basit uzun anahtarla kilitlenen, üstte kapı kolu kare deliği altta anahtar deliği olan standart iç kapı kutusu hangisi?",
+            "tarif_tipi": "gundelik_konusma",
+            "gold_id": "KAP-017",
+            "gold_ad": "Oda kapısı gömme kilidi",
+            "pred1_id": "KAP-039",
+            "pred1_ad": "Kapı kolu rozeti",
+            "gold_rank": 4
+          },
+          {
+            "tarif_id": "KAP-019-T09",
+            "tarif": "Oda kapısındaki gibi basit anahtarlı değil de içine silindir göbek oturtulan o kapı içi mekanizma hangisi?",
+            "tarif_tipi": "gundelik_konusma",
+            "gold_id": "KAP-019",
+            "gold_ad": "Silindirli gömme kapı kilidi",
+            "pred1_id": "KAP-017",
+            "pred1_ad": "Oda kapısı gömme kilidi",
+            "gold_rank": 3
+          }
+        ]
+      }
+    },
+    "dense": {
+      "overall": {
+        "n_queries": 1500,
+        "recall_at_1": 0.858,
+        "recall_at_3": 0.9693,
+        "recall_at_5": 0.9853,
+        "recall_at_10": 0.9947,
+        "mrr_at_10": 0.9152,
+        "ndcg_at_10": 0.9352,
+        "avg_questions": 0.0,
+        "latency_mean_ms": 63.06,
+        "latency_p50_ms": 78.64,
+        "latency_p95_ms": 96.71
+      },
+      "by_kategori": {
+        "Conta ve sızdırmazlık elemanları": {
+          "n_queries": 150,
+          "recall_at_1": 0.9133,
+          "recall_at_3": 0.9733,
+          "recall_at_5": 0.9867,
+          "recall_at_10": 0.9933,
+          "mrr_at_10": 0.947,
+          "ndcg_at_10": 0.9586,
+          "avg_questions": 0.0,
+          "latency_mean_ms": 43.75,
+          "latency_p50_ms": 35.07,
+          "latency_p95_ms": 50.94
+        },
+        "Kapı ve pencere donanımları": {
+          "n_queries": 240,
+          "recall_at_1": 0.8625,
+          "recall_at_3": 0.9667,
+          "recall_at_5": 0.9833,
+          "recall_at_10": 0.9958,
+          "mrr_at_10": 0.9171,
+          "ndcg_at_10": 0.9367,
+          "avg_questions": 0.0,
+          "latency_mean_ms": 85.23,
+          "latency_p50_ms": 89.37,
+          "latency_p95_ms": 97.52
+        },
+        "Mobilya bağlantı elemanları": {
+          "n_queries": 300,
+          "recall_at_1": 0.8833,
+          "recall_at_3": 0.9967,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr_at_10": 0.9369,
+          "ndcg_at_10": 0.9532,
+          "avg_questions": 0.0,
+          "latency_mean_ms": 90.89,
+          "latency_p50_ms": 90.69,
+          "latency_p95_ms": 97.87
+        },
+        "Mobilya mekanizmaları": {
+          "n_queries": 210,
+          "recall_at_1": 0.7952,
+          "recall_at_3": 0.9429,
+          "recall_at_5": 0.9667,
+          "recall_at_10": 0.9905,
+          "mrr_at_10": 0.8696,
+          "ndcg_at_10": 0.8996,
+          "avg_questions": 0.0,
+          "latency_mean_ms": 92.25,
+          "latency_p50_ms": 91.57,
+          "latency_p95_ms": 100.47
+        },
+        "Musluk ve bağlantı parçaları": {
+          "n_queries": 300,
+          "recall_at_1": 0.8267,
+          "recall_at_3": 0.96,
+          "recall_at_5": 0.98,
+          "recall_at_10": 0.99,
+          "mrr_at_10": 0.898,
+          "ndcg_at_10": 0.9214,
+          "avg_questions": 0.0,
+          "latency_mean_ms": 37.07,
+          "latency_p50_ms": 32.37,
+          "latency_p95_ms": 86.81
+        },
+        "Vida, somun ve sabitleme elemanları": {
+          "n_queries": 300,
+          "recall_at_1": 0.8767,
+          "recall_at_3": 0.97,
+          "recall_at_5": 0.99,
+          "recall_at_10": 0.9967,
+          "mrr_at_10": 0.9252,
+          "ndcg_at_10": 0.9431,
+          "avg_questions": 0.0,
+          "latency_mean_ms": 32.69,
+          "latency_p50_ms": 32.0,
+          "latency_p95_ms": 36.28
+        }
+      },
+      "by_tarif_tipi": {
+        "gundelik_konusma": {
+          "n_queries": 500,
+          "recall_at_1": 0.882,
+          "recall_at_3": 0.978,
+          "recall_at_5": 0.99,
+          "recall_at_10": 0.998,
+          "mrr_at_10": 0.9307,
+          "ndcg_at_10": 0.9477,
+          "avg_questions": 0.0,
+          "latency_mean_ms": 62.47,
+          "latency_p50_ms": 70.54,
+          "latency_p95_ms": 97.18
+        },
+        "problem_odakli": {
+          "n_queries": 500,
+          "recall_at_1": 0.88,
+          "recall_at_3": 0.97,
+          "recall_at_5": 0.984,
+          "recall_at_10": 0.996,
+          "mrr_at_10": 0.9269,
+          "ndcg_at_10": 0.9442,
+          "avg_questions": 0.0,
+          "latency_mean_ms": 64.43,
+          "latency_p50_ms": 83.09,
+          "latency_p95_ms": 96.72
+        },
+        "yanlis_hatirlama": {
+          "n_queries": 500,
+          "recall_at_1": 0.812,
+          "recall_at_3": 0.96,
+          "recall_at_5": 0.982,
+          "recall_at_10": 0.99,
+          "mrr_at_10": 0.888,
+          "ndcg_at_10": 0.9138,
+          "avg_questions": 0.0,
+          "latency_mean_ms": 62.28,
+          "latency_p50_ms": 71.9,
+          "latency_p95_ms": 96.2
+        }
+      },
+      "by_zorluk": {
+        "orta": {
+          "n_queries": 500,
+          "recall_at_1": 0.812,
+          "recall_at_3": 0.96,
+          "recall_at_5": 0.982,
+          "recall_at_10": 0.99,
+          "mrr_at_10": 0.888,
+          "ndcg_at_10": 0.9138,
+          "avg_questions": 0.0,
+          "latency_mean_ms": 62.28,
+          "latency_p50_ms": 71.9,
+          "latency_p95_ms": 96.2
+        },
+        "zor": {
+          "n_queries": 1000,
+          "recall_at_1": 0.881,
+          "recall_at_3": 0.974,
+          "recall_at_5": 0.987,
+          "recall_at_10": 0.997,
+          "mrr_at_10": 0.9288,
+          "ndcg_at_10": 0.9459,
+          "avg_questions": 0.0,
+          "latency_mean_ms": 63.45,
+          "latency_p50_ms": 78.64,
+          "latency_p95_ms": 97.12
+        }
+      },
+      "error_analysis": {
+        "top1_misses": 213,
+        "miss_is_confusable_pair_pct": 0.4648,
+        "miss_same_alt_kategori_pct": 0.6103,
+        "miss_same_kategori_pct": 0.8545,
+        "sample_misses": [
+          {
+            "tarif_id": "CON-001-T09",
+            "tarif": "Usta hani düz değil de kesiti hortum gibi tam yuvarlak olan küçük siyah kauçuk halkalardan var mı",
+            "tarif_tipi": "gundelik_konusma",
+            "gold_id": "CON-001",
+            "gold_ad": "O-ring conta (NBR kauçuk)",
+            "pred1_id": "CON-005",
+            "pred1_ad": "EPDM düz kauçuk musluk contası",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "CON-002-T08",
+            "tarif": "Çay makinesinin musluk gövdesinden kaynar su damlıyor, içindeki şeffaf yuvarlak lastik erimiş",
+            "tarif_tipi": "problem_odakli",
+            "gold_id": "CON-002",
+            "gold_ad": "Silikon O-ring conta",
+            "pred1_id": "CON-001",
+            "pred1_ad": "O-ring conta (NBR kauçuk)",
+            "gold_rank": 7
+          },
+          {
+            "tarif_id": "CON-009-T10",
+            "tarif": "Telli hortum lastiği veya kum tutucu rakor contası diye arıyorum",
+            "tarif_tipi": "yanlis_hatirlama",
+            "gold_id": "CON-009",
+            "gold_ad": "Süzgeçli kauçuk conta",
+            "pred1_id": "CON-005",
+            "pred1_ad": "EPDM düz kauçuk musluk contası",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "CON-010-T08",
+            "tarif": "Batarya ucundaki su köpürtücü başlığı sıksam da yanından akıtıyor, içindeki incecik halka ezilmiş",
+            "tarif_tipi": "problem_odakli",
+            "gold_id": "CON-010",
+            "gold_ad": "Perlatör contası",
+            "pred1_id": "MUS-018",
+            "pred1_ad": "Spiral çekilebilir eviye bataryası hortumu",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "CON-011-T09",
+            "tarif": "Usta şu banyo duş hortumunun iki ucundaki somunların içine atılan standart lastiklerden var mı",
+            "tarif_tipi": "gundelik_konusma",
+            "gold_id": "CON-011",
+            "gold_ad": "Duş hortumu contası (1/2 inç)",
+            "pred1_id": "MUS-014",
+            "pred1_ad": "Duş hortumu",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "CON-018-T08",
+            "tarif": "Lavabo altındaki metal tahliye borusunun ek yerinden su kaçıyor, boruyu saran eğimli sıkıştırma lastiği bozulmuş",
+            "tarif_tipi": "problem_odakli",
+            "gold_id": "CON-018",
+            "gold_ad": "Konik sıkma conta",
+            "pred1_id": "CON-049",
+            "pred1_ad": "Lavabo sifonu konik contası",
+            "gold_rank": 5
+          },
+          {
+            "tarif_id": "CON-019-T08",
+            "tarif": "Oda kapısı kapanınca biraz boşluk kalıyor ve koridordan ses geliyor, orta kalınlıkta yapışkanlı kauçuk fitil arıyorum",
+            "tarif_tipi": "problem_odakli",
+            "gold_id": "CON-019",
+            "gold_ad": "Kendinden yapışkanlı D profil kauçuk kapı fitili",
+            "pred1_id": "CON-021",
+            "pred1_ad": "Kendinden yapışkanlı P profil kapı fitili",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "CON-020-T08",
+            "tarif": "Dolap kapağı çarparken ses yapıyor ve içeri toz alıyor, kapıyı kastırmayacak çok ince yapışkanlı kauçuk şerit lazım",
+            "tarif_tipi": "problem_odakli",
+            "gold_id": "CON-020",
+            "gold_ad": "Kendinden yapışkanlı E profil kapı fitili",
+            "pred1_id": "MEK-056",
+            "pred1_ad": "Sürgü kapak kenar toz fırçası profili",
+            "gold_rank": null
+          },
+          {
+            "tarif_id": "CON-028-T08",
+            "tarif": "Kapı altından hamam böceği ve toz girmesin diye yere hafifçe değip süpüren şeffaf yapışkanlı şerit takacağım",
+            "tarif_tipi": "problem_odakli",
+            "gold_id": "CON-028",
+            "gold_ad": "Kendinden yapışkanlı silikon kapı altı şeridi",
+            "pred1_id": "CON-025",
+            "pred1_ad": "Kendinden yapışkanlı kapı altı fırça bandı",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "CON-029-T08",
+            "tarif": "Cam balkonun üst ve alt rayındaki kıllı şeritler aşındığı için içeri toz doluyor, kanala geçmeli fırça fitil lazım",
+            "tarif_tipi": "problem_odakli",
+            "gold_id": "CON-029",
+            "gold_ad": "Sürme pencere ve sineklik kıl fitili",
+            "pred1_id": "CON-032",
+            "pred1_ad": "Cam balkon mıknatıslı birleşim fitili",
+            "gold_rank": 5
+          },
+          {
+            "tarif_id": "CON-038-T08",
+            "tarif": "Basınçlı hava hattındaki metal rakorlar titreşimden gevşeyip kaçırıyor, dişleri hem kilitleyip hem mühürleyen sıvı ilaç arıyorum",
+            "tarif_tipi": "problem_odakli",
+            "gold_id": "CON-038",
+            "gold_ad": "Sıvı conta (anaerobik diş sızdırmazlık)",
+            "pred1_id": "VID-052",
+            "pred1_ad": "Yaylı rondela",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "CON-049-T08",
+            "tarif": "Eviye altındaki plastik uzatma borusunun somunundan su kaçıyor, boruyu saran 40 mm ölçüsünde eğimli sıkma halkası lazım",
+            "tarif_tipi": "problem_odakli",
+            "gold_id": "CON-049",
+            "gold_ad": "Lavabo sifonu konik contası",
+            "pred1_id": "VID-088",
+            "pred1_ad": "Sonsuz vidalı metal hortum kelepçesi",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "CON-049-T10",
+            "tarif": "Eviye sifon lastiği veya 32-40 mm gider borusu contası diye arıyorum",
+            "tarif_tipi": "yanlis_hatirlama",
+            "gold_id": "CON-049",
+            "gold_ad": "Lavabo sifonu konik contası",
+            "pred1_id": "MUS-049",
+            "pred1_ad": "Sifon duvar çıkış adaptörü",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "KAP-004-T10",
+            "tarif": "Ahşap oda kapısı için vidalı geçme kapı menteşesi gerekiyor.",
+            "tarif_tipi": "yanlis_hatirlama",
+            "gold_id": "KAP-004",
+            "gold_ad": "Kovanlı menteşe",
+            "pred1_id": "KAP-001",
+            "pred1_ad": "Yaprak menteşe",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "KAP-006-T09",
+            "tarif": "Kapı açılınca ortasında mafsallı kolları açılan ama kapanınca tamamen saklanan o şık bağlantı parçası ne?",
+            "tarif_tipi": "gundelik_konusma",
+            "gold_id": "KAP-006",
+            "gold_ad": "Gizli kapı menteşesi",
+            "pred1_id": "KAP-071",
+            "pred1_ad": "Hidrolik kapı kapatıcı kolu",
+            "gold_rank": 5
+          },
+          {
+            "tarif_id": "KAP-007-T08",
+            "tarif": "Kapıyı itip geçtikten sonra arkamdan kendi kendine kapansın diye içine yay konmuş kapı bağlantısı arıyorum.",
+            "tarif_tipi": "problem_odakli",
+            "gold_id": "KAP-007",
+            "gold_ad": "Yaylı kapı menteşesi",
+            "pred1_id": "KAP-072",
+            "pred1_ad": "Yaylı kapı kapatıcı",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "KAP-007-T09",
+            "tarif": "Küçük bir pimle yay sertliği ayarlanan, kapıyı otomatik geri getiren silindirli bağlantı hangisi?",
+            "tarif_tipi": "gundelik_konusma",
+            "gold_id": "KAP-007",
+            "gold_ad": "Yaylı kapı menteşesi",
+            "pred1_id": "KAP-072",
+            "pred1_ad": "Yaylı kapı kapatıcı",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "KAP-011-T09",
+            "tarif": "Üstünde küçük şapkası olan, kapı veya pencere bağlantısının ortasından geçen o ince metal çivi neydi?",
+            "tarif_tipi": "gundelik_konusma",
+            "gold_id": "KAP-011",
+            "gold_ad": "Menteşe pimi",
+            "pred1_id": "VID-083",
+            "pred1_ad": "Başsız ince çıta çivisi",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "KAP-011-T10",
+            "tarif": "Ayrılabilir kapı bağlantısı için menteşe çivisi lazım.",
+            "tarif_tipi": "yanlis_hatirlama",
+            "gold_id": "KAP-011",
+            "gold_ad": "Menteşe pimi",
+            "pred1_id": "KAP-010",
+            "pred1_ad": "Ayrılabilir bayrak menteşe",
+            "gold_rank": 3
+          },
+          {
+            "tarif_id": "KAP-014-T10",
+            "tarif": "Katlanır ahşap kapı için sürekli boy menteşe alacağım.",
+            "tarif_tipi": "yanlis_hatirlama",
+            "gold_id": "KAP-014",
+            "gold_ad": "Piyano menteşe",
+            "pred1_id": "KAP-001",
+            "pred1_ad": "Yaprak menteşe",
+            "gold_rank": 3
+          }
+        ]
+      }
+    },
+    "hybrid": {
+      "overall": {
+        "n_queries": 1500,
+        "recall_at_1": 0.8873,
+        "recall_at_3": 0.9853,
+        "recall_at_5": 0.9953,
+        "recall_at_10": 0.9987,
+        "mrr_at_10": 0.9368,
+        "ndcg_at_10": 0.9526,
+        "avg_questions": 0.0,
+        "latency_mean_ms": 42.13,
+        "latency_p50_ms": 40.92,
+        "latency_p95_ms": 49.47
+      },
+      "by_kategori": {
+        "Conta ve sızdırmazlık elemanları": {
+          "n_queries": 150,
+          "recall_at_1": 0.9467,
+          "recall_at_3": 0.98,
+          "recall_at_5": 0.9933,
+          "recall_at_10": 1.0,
+          "mrr_at_10": 0.9676,
+          "ndcg_at_10": 0.9757,
+          "avg_questions": 0.0,
+          "latency_mean_ms": 40.72,
+          "latency_p50_ms": 40.48,
+          "latency_p95_ms": 42.82
+        },
+        "Kapı ve pencere donanımları": {
+          "n_queries": 240,
+          "recall_at_1": 0.8875,
+          "recall_at_3": 0.9792,
+          "recall_at_5": 0.9917,
+          "recall_at_10": 0.9958,
+          "mrr_at_10": 0.9348,
+          "ndcg_at_10": 0.9503,
+          "avg_questions": 0.0,
+          "latency_mean_ms": 40.97,
+          "latency_p50_ms": 40.73,
+          "latency_p95_ms": 42.93
+        },
+        "Mobilya bağlantı elemanları": {
+          "n_queries": 300,
+          "recall_at_1": 0.9267,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr_at_10": 0.9606,
+          "ndcg_at_10": 0.9708,
+          "avg_questions": 0.0,
+          "latency_mean_ms": 41.88,
+          "latency_p50_ms": 41.04,
+          "latency_p95_ms": 47.89
+        },
+        "Mobilya mekanizmaları": {
+          "n_queries": 210,
+          "recall_at_1": 0.8,
+          "recall_at_3": 0.9762,
+          "recall_at_5": 0.9952,
+          "recall_at_10": 0.9952,
+          "mrr_at_10": 0.8871,
+          "ndcg_at_10": 0.9148,
+          "avg_questions": 0.0,
+          "latency_mean_ms": 46.34,
+          "latency_p50_ms": 41.72,
+          "latency_p95_ms": 69.52
+        },
+        "Musluk ve bağlantı parçaları": {
+          "n_queries": 300,
+          "recall_at_1": 0.8633,
+          "recall_at_3": 0.9767,
+          "recall_at_5": 0.99,
+          "recall_at_10": 1.0,
+          "mrr_at_10": 0.923,
+          "ndcg_at_10": 0.9425,
+          "avg_questions": 0.0,
+          "latency_mean_ms": 41.71,
+          "latency_p50_ms": 41.02,
+          "latency_p95_ms": 47.84
+        },
+        "Vida, somun ve sabitleme elemanları": {
+          "n_queries": 300,
+          "recall_at_1": 0.9033,
+          "recall_at_3": 0.9933,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr_at_10": 0.948,
+          "ndcg_at_10": 0.9614,
+          "avg_questions": 0.0,
+          "latency_mean_ms": 41.5,
+          "latency_p50_ms": 40.85,
+          "latency_p95_ms": 46.96
+        }
+      },
+      "by_tarif_tipi": {
+        "gundelik_konusma": {
+          "n_queries": 500,
+          "recall_at_1": 0.894,
+          "recall_at_3": 0.988,
+          "recall_at_5": 0.996,
+          "recall_at_10": 0.998,
+          "mrr_at_10": 0.9397,
+          "ndcg_at_10": 0.9546,
+          "avg_questions": 0.0,
+          "latency_mean_ms": 42.42,
+          "latency_p50_ms": 41.3,
+          "latency_p95_ms": 48.16
+        },
+        "problem_odakli": {
+          "n_queries": 500,
+          "recall_at_1": 0.904,
+          "recall_at_3": 0.988,
+          "recall_at_5": 0.996,
+          "recall_at_10": 0.998,
+          "mrr_at_10": 0.947,
+          "ndcg_at_10": 0.9601,
+          "avg_questions": 0.0,
+          "latency_mean_ms": 42.64,
+          "latency_p50_ms": 41.23,
+          "latency_p95_ms": 50.83
+        },
+        "yanlis_hatirlama": {
+          "n_queries": 500,
+          "recall_at_1": 0.864,
+          "recall_at_3": 0.98,
+          "recall_at_5": 0.994,
+          "recall_at_10": 1.0,
+          "mrr_at_10": 0.9239,
+          "ndcg_at_10": 0.9433,
+          "avg_questions": 0.0,
+          "latency_mean_ms": 41.33,
+          "latency_p50_ms": 40.09,
+          "latency_p95_ms": 49.47
+        }
+      },
+      "by_zorluk": {
+        "orta": {
+          "n_queries": 500,
+          "recall_at_1": 0.864,
+          "recall_at_3": 0.98,
+          "recall_at_5": 0.994,
+          "recall_at_10": 1.0,
+          "mrr_at_10": 0.9239,
+          "ndcg_at_10": 0.9433,
+          "avg_questions": 0.0,
+          "latency_mean_ms": 41.33,
+          "latency_p50_ms": 40.09,
+          "latency_p95_ms": 49.47
+        },
+        "zor": {
+          "n_queries": 1000,
+          "recall_at_1": 0.899,
+          "recall_at_3": 0.988,
+          "recall_at_5": 0.996,
+          "recall_at_10": 0.998,
+          "mrr_at_10": 0.9433,
+          "ndcg_at_10": 0.9573,
+          "avg_questions": 0.0,
+          "latency_mean_ms": 42.53,
+          "latency_p50_ms": 41.27,
+          "latency_p95_ms": 49.45
+        }
+      },
+      "error_analysis": {
+        "top1_misses": 169,
+        "miss_is_confusable_pair_pct": 0.5621,
+        "miss_same_alt_kategori_pct": 0.645,
+        "miss_same_kategori_pct": 0.8817,
+        "sample_misses": [
+          {
+            "tarif_id": "CON-001-T09",
+            "tarif": "Usta hani düz değil de kesiti hortum gibi tam yuvarlak olan küçük siyah kauçuk halkalardan var mı",
+            "tarif_tipi": "gundelik_konusma",
+            "gold_id": "CON-001",
+            "gold_ad": "O-ring conta (NBR kauçuk)",
+            "pred1_id": "CON-005",
+            "pred1_ad": "EPDM düz kauçuk musluk contası",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "CON-002-T08",
+            "tarif": "Çay makinesinin musluk gövdesinden kaynar su damlıyor, içindeki şeffaf yuvarlak lastik erimiş",
+            "tarif_tipi": "problem_odakli",
+            "gold_id": "CON-002",
+            "gold_ad": "Silikon O-ring conta",
+            "pred1_id": "CON-001",
+            "pred1_ad": "O-ring conta (NBR kauçuk)",
+            "gold_rank": 4
+          },
+          {
+            "tarif_id": "CON-009-T10",
+            "tarif": "Telli hortum lastiği veya kum tutucu rakor contası diye arıyorum",
+            "tarif_tipi": "yanlis_hatirlama",
+            "gold_id": "CON-009",
+            "gold_ad": "Süzgeçli kauçuk conta",
+            "pred1_id": "CON-005",
+            "pred1_ad": "EPDM düz kauçuk musluk contası",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "CON-018-T08",
+            "tarif": "Lavabo altındaki metal tahliye borusunun ek yerinden su kaçıyor, boruyu saran eğimli sıkıştırma lastiği bozulmuş",
+            "tarif_tipi": "problem_odakli",
+            "gold_id": "CON-018",
+            "gold_ad": "Konik sıkma conta",
+            "pred1_id": "CON-049",
+            "pred1_ad": "Lavabo sifonu konik contası",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "CON-020-T08",
+            "tarif": "Dolap kapağı çarparken ses yapıyor ve içeri toz alıyor, kapıyı kastırmayacak çok ince yapışkanlı kauçuk şerit lazım",
+            "tarif_tipi": "problem_odakli",
+            "gold_id": "CON-020",
+            "gold_ad": "Kendinden yapışkanlı E profil kapı fitili",
+            "pred1_id": "MEK-056",
+            "pred1_ad": "Sürgü kapak kenar toz fırçası profili",
+            "gold_rank": 7
+          },
+          {
+            "tarif_id": "CON-028-T08",
+            "tarif": "Kapı altından hamam böceği ve toz girmesin diye yere hafifçe değip süpüren şeffaf yapışkanlı şerit takacağım",
+            "tarif_tipi": "problem_odakli",
+            "gold_id": "CON-028",
+            "gold_ad": "Kendinden yapışkanlı silikon kapı altı şeridi",
+            "pred1_id": "CON-025",
+            "pred1_ad": "Kendinden yapışkanlı kapı altı fırça bandı",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "CON-029-T08",
+            "tarif": "Cam balkonun üst ve alt rayındaki kıllı şeritler aşındığı için içeri toz doluyor, kanala geçmeli fırça fitil lazım",
+            "tarif_tipi": "problem_odakli",
+            "gold_id": "CON-029",
+            "gold_ad": "Sürme pencere ve sineklik kıl fitili",
+            "pred1_id": "MEK-056",
+            "pred1_ad": "Sürgü kapak kenar toz fırçası profili",
+            "gold_rank": 4
+          },
+          {
+            "tarif_id": "CON-049-T10",
+            "tarif": "Eviye sifon lastiği veya 32-40 mm gider borusu contası diye arıyorum",
+            "tarif_tipi": "yanlis_hatirlama",
+            "gold_id": "CON-049",
+            "gold_ad": "Lavabo sifonu konik contası",
+            "pred1_id": "MUS-049",
+            "pred1_ad": "Sifon duvar çıkış adaptörü",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "KAP-002-T09",
+            "tarif": "Biri büyük biri küçük kanatlı, kapanınca küçük kanat büyüğün içine oturan o ince metal şeyin adı ne?",
+            "tarif_tipi": "gundelik_konusma",
+            "gold_id": "KAP-002",
+            "gold_ad": "Kelebek menteşe",
+            "pred1_id": "KAP-074",
+            "pred1_ad": "Gömme kapı sürgüsü",
+            "gold_rank": 4
+          },
+          {
+            "tarif_id": "KAP-004-T10",
+            "tarif": "Ahşap oda kapısı için vidalı geçme kapı menteşesi gerekiyor.",
+            "tarif_tipi": "yanlis_hatirlama",
+            "gold_id": "KAP-004",
+            "gold_ad": "Kovanlı menteşe",
+            "pred1_id": "KAP-001",
+            "pred1_ad": "Yaprak menteşe",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "KAP-006-T09",
+            "tarif": "Kapı açılınca ortasında mafsallı kolları açılan ama kapanınca tamamen saklanan o şık bağlantı parçası ne?",
+            "tarif_tipi": "gundelik_konusma",
+            "gold_id": "KAP-006",
+            "gold_ad": "Gizli kapı menteşesi",
+            "pred1_id": "KAP-071",
+            "pred1_ad": "Hidrolik kapı kapatıcı kolu",
+            "gold_rank": 9
+          },
+          {
+            "tarif_id": "KAP-007-T08",
+            "tarif": "Kapıyı itip geçtikten sonra arkamdan kendi kendine kapansın diye içine yay konmuş kapı bağlantısı arıyorum.",
+            "tarif_tipi": "problem_odakli",
+            "gold_id": "KAP-007",
+            "gold_ad": "Yaylı kapı menteşesi",
+            "pred1_id": "KAP-072",
+            "pred1_ad": "Yaylı kapı kapatıcı",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "KAP-011-T08",
+            "tarif": "Pencere kanadını üstten tutan bağlantının içindeki ince çelik çubuk düştü, sadece o çubuğu alacağım.",
+            "tarif_tipi": "problem_odakli",
+            "gold_id": "KAP-011",
+            "gold_ad": "Menteşe pimi",
+            "pred1_id": "KAP-052",
+            "pred1_ad": "Çift açılım makası",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "KAP-011-T10",
+            "tarif": "Ayrılabilir kapı bağlantısı için menteşe çivisi lazım.",
+            "tarif_tipi": "yanlis_hatirlama",
+            "gold_id": "KAP-011",
+            "gold_ad": "Menteşe pimi",
+            "pred1_id": "KAP-010",
+            "pred1_ad": "Ayrılabilir bayrak menteşe",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "KAP-014-T10",
+            "tarif": "Katlanır ahşap kapı için sürekli boy menteşe alacağım.",
+            "tarif_tipi": "yanlis_hatirlama",
+            "gold_id": "KAP-014",
+            "gold_ad": "Piyano menteşe",
+            "pred1_id": "KAP-001",
+            "pred1_ad": "Yaprak menteşe",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "KAP-016-T10",
+            "tarif": "Duşakabin cam kapısı için cam-cam menteşe alacağım.",
+            "tarif_tipi": "yanlis_hatirlama",
+            "gold_id": "KAP-016",
+            "gold_ad": "Cam kapı menteşesi",
+            "pred1_id": "CON-047",
+            "pred1_ad": "Duşakabin mıknatıslı kapı fitili",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "KAP-017-T09",
+            "tarif": "Basit uzun anahtarla kilitlenen, üstte kapı kolu kare deliği altta anahtar deliği olan standart iç kapı kutusu hangisi?",
+            "tarif_tipi": "gundelik_konusma",
+            "gold_id": "KAP-017",
+            "gold_ad": "Oda kapısı gömme kilidi",
+            "pred1_id": "KAP-035",
+            "pred1_ad": "Aynalı kapı kolu",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "KAP-018-T09",
+            "tarif": "Üstte kapı kolu mili, altta ise anahtar yerine ince kare mandal deliği olan iç kapı mekanizması hangisi?",
+            "tarif_tipi": "gundelik_konusma",
+            "gold_id": "KAP-018",
+            "gold_ad": "WC gömme kilidi",
+            "pred1_id": "KAP-038",
+            "pred1_ad": "Kapı kolu mili",
+            "gold_rank": 3
+          },
+          {
+            "tarif_id": "KAP-028-T09",
+            "tarif": "Ahşap vidası gibi sivri olmayan, sadece kilit göbeğini tutturmaya yarayan o uzun ince metal vida hangisi?",
+            "tarif_tipi": "gundelik_konusma",
+            "gold_id": "KAP-028",
+            "gold_ad": "Barel tespit vidası",
+            "pred1_id": "VID-004",
+            "pred1_ad": "Sivri uçlu sac vidası",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "KAP-030-T08",
+            "tarif": "Diyafonla kapıyı açtığımızda kasadaki dil serbest kalmıyor, elektrik kablolu o kasa karşılığını yenileyeceğim.",
+            "tarif_tipi": "problem_odakli",
+            "gold_id": "KAP-030",
+            "gold_ad": "Elektrikli kapı karşılığı",
+            "pred1_id": "KAP-029",
+            "pred1_ad": "Kilit karşılığı",
+            "gold_rank": 2
+          }
+        ]
+      }
+    },
+    "hybrid_ig": {
+      "overall": {
+        "n_queries": 1500,
+        "recall_at_1": 0.97,
+        "recall_at_3": 0.99,
+        "recall_at_5": 0.996,
+        "recall_at_10": 0.9987,
+        "mrr_at_10": 0.9814,
+        "ndcg_at_10": 0.9857,
+        "avg_questions": 1.063,
+        "latency_mean_ms": 42.53,
+        "latency_p50_ms": 41.05,
+        "latency_p95_ms": 51.36
+      },
+      "by_kategori": {
+        "Conta ve sızdırmazlık elemanları": {
+          "n_queries": 150,
+          "recall_at_1": 0.98,
+          "recall_at_3": 0.9933,
+          "recall_at_5": 0.9933,
+          "recall_at_10": 1.0,
+          "mrr_at_10": 0.9876,
+          "ndcg_at_10": 0.9906,
+          "avg_questions": 1.2,
+          "latency_mean_ms": 41.14,
+          "latency_p50_ms": 40.42,
+          "latency_p95_ms": 47.23
+        },
+        "Kapı ve pencere donanımları": {
+          "n_queries": 240,
+          "recall_at_1": 0.9583,
+          "recall_at_3": 0.9833,
+          "recall_at_5": 0.9917,
+          "recall_at_10": 0.9958,
+          "mrr_at_10": 0.9727,
+          "ndcg_at_10": 0.9784,
+          "avg_questions": 0.975,
+          "latency_mean_ms": 41.5,
+          "latency_p50_ms": 40.86,
+          "latency_p95_ms": 44.97
+        },
+        "Mobilya bağlantı elemanları": {
+          "n_queries": 300,
+          "recall_at_1": 0.99,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr_at_10": 0.995,
+          "ndcg_at_10": 0.9963,
+          "avg_questions": 1.01,
+          "latency_mean_ms": 42.46,
+          "latency_p50_ms": 41.53,
+          "latency_p95_ms": 47.92
+        },
+        "Mobilya mekanizmaları": {
+          "n_queries": 210,
+          "recall_at_1": 0.9524,
+          "recall_at_3": 0.9857,
+          "recall_at_5": 0.9952,
+          "recall_at_10": 0.9952,
+          "mrr_at_10": 0.9706,
+          "ndcg_at_10": 0.9769,
+          "avg_questions": 1.152,
+          "latency_mean_ms": 47.9,
+          "latency_p50_ms": 43.02,
+          "latency_p95_ms": 69.46
+        },
+        "Musluk ve bağlantı parçaları": {
+          "n_queries": 300,
+          "recall_at_1": 0.9567,
+          "recall_at_3": 0.9833,
+          "recall_at_5": 0.9933,
+          "recall_at_10": 1.0,
+          "mrr_at_10": 0.9727,
+          "ndcg_at_10": 0.9794,
+          "avg_questions": 1.07,
+          "latency_mean_ms": 41.77,
+          "latency_p50_ms": 41.09,
+          "latency_p95_ms": 47.43
+        },
+        "Vida, somun ve sabitleme elemanları": {
+          "n_queries": 300,
+          "recall_at_1": 0.98,
+          "recall_at_3": 0.9933,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr_at_10": 0.9878,
+          "ndcg_at_10": 0.9908,
+          "avg_questions": 1.05,
+          "latency_mean_ms": 41.13,
+          "latency_p50_ms": 40.78,
+          "latency_p95_ms": 44.12
+        }
+      },
+      "by_tarif_tipi": {
+        "gundelik_konusma": {
+          "n_queries": 500,
+          "recall_at_1": 0.968,
+          "recall_at_3": 0.99,
+          "recall_at_5": 0.996,
+          "recall_at_10": 0.998,
+          "mrr_at_10": 0.9804,
+          "ndcg_at_10": 0.9848,
+          "avg_questions": 1.074,
+          "latency_mean_ms": 42.8,
+          "latency_p50_ms": 41.47,
+          "latency_p95_ms": 51.37
+        },
+        "problem_odakli": {
+          "n_queries": 500,
+          "recall_at_1": 0.976,
+          "recall_at_3": 0.992,
+          "recall_at_5": 0.996,
+          "recall_at_10": 0.998,
+          "mrr_at_10": 0.9853,
+          "ndcg_at_10": 0.9885,
+          "avg_questions": 1.118,
+          "latency_mean_ms": 42.82,
+          "latency_p50_ms": 41.32,
+          "latency_p95_ms": 50.29
+        },
+        "yanlis_hatirlama": {
+          "n_queries": 500,
+          "recall_at_1": 0.966,
+          "recall_at_3": 0.988,
+          "recall_at_5": 0.996,
+          "recall_at_10": 1.0,
+          "mrr_at_10": 0.9785,
+          "ndcg_at_10": 0.9838,
+          "avg_questions": 0.998,
+          "latency_mean_ms": 41.98,
+          "latency_p50_ms": 40.32,
+          "latency_p95_ms": 51.28
+        }
+      },
+      "by_zorluk": {
+        "orta": {
+          "n_queries": 500,
+          "recall_at_1": 0.966,
+          "recall_at_3": 0.988,
+          "recall_at_5": 0.996,
+          "recall_at_10": 1.0,
+          "mrr_at_10": 0.9785,
+          "ndcg_at_10": 0.9838,
+          "avg_questions": 0.998,
+          "latency_mean_ms": 41.98,
+          "latency_p50_ms": 40.32,
+          "latency_p95_ms": 51.28
+        },
+        "zor": {
+          "n_queries": 1000,
+          "recall_at_1": 0.972,
+          "recall_at_3": 0.991,
+          "recall_at_5": 0.996,
+          "recall_at_10": 0.998,
+          "mrr_at_10": 0.9828,
+          "ndcg_at_10": 0.9866,
+          "avg_questions": 1.096,
+          "latency_mean_ms": 42.81,
+          "latency_p50_ms": 41.38,
+          "latency_p95_ms": 51.36
+        }
+      },
+      "error_analysis": {
+        "top1_misses": 45,
+        "miss_is_confusable_pair_pct": 0.5111,
+        "miss_same_alt_kategori_pct": 0.6444,
+        "miss_same_kategori_pct": 0.9556,
+        "sample_misses": [
+          {
+            "tarif_id": "CON-002-T08",
+            "tarif": "Çay makinesinin musluk gövdesinden kaynar su damlıyor, içindeki şeffaf yuvarlak lastik erimiş",
+            "tarif_tipi": "problem_odakli",
+            "gold_id": "CON-002",
+            "gold_ad": "Silikon O-ring conta",
+            "pred1_id": "CON-001",
+            "pred1_ad": "O-ring conta (NBR kauçuk)",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "CON-020-T08",
+            "tarif": "Dolap kapağı çarparken ses yapıyor ve içeri toz alıyor, kapıyı kastırmayacak çok ince yapışkanlı kauçuk şerit lazım",
+            "tarif_tipi": "problem_odakli",
+            "gold_id": "CON-020",
+            "gold_ad": "Kendinden yapışkanlı E profil kapı fitili",
+            "pred1_id": "CON-019",
+            "pred1_ad": "Kendinden yapışkanlı D profil kauçuk kapı fitili",
+            "gold_rank": 7
+          },
+          {
+            "tarif_id": "CON-029-T08",
+            "tarif": "Cam balkonun üst ve alt rayındaki kıllı şeritler aşındığı için içeri toz doluyor, kanala geçmeli fırça fitil lazım",
+            "tarif_tipi": "problem_odakli",
+            "gold_id": "CON-029",
+            "gold_ad": "Sürme pencere ve sineklik kıl fitili",
+            "pred1_id": "MEK-056",
+            "pred1_ad": "Sürgü kapak kenar toz fırçası profili",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "KAP-002-T09",
+            "tarif": "Biri büyük biri küçük kanatlı, kapanınca küçük kanat büyüğün içine oturan o ince metal şeyin adı ne?",
+            "tarif_tipi": "gundelik_konusma",
+            "gold_id": "KAP-002",
+            "gold_ad": "Kelebek menteşe",
+            "pred1_id": "KAP-074",
+            "pred1_ad": "Gömme kapı sürgüsü",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "KAP-006-T09",
+            "tarif": "Kapı açılınca ortasında mafsallı kolları açılan ama kapanınca tamamen saklanan o şık bağlantı parçası ne?",
+            "tarif_tipi": "gundelik_konusma",
+            "gold_id": "KAP-006",
+            "gold_ad": "Gizli kapı menteşesi",
+            "pred1_id": "KAP-071",
+            "pred1_ad": "Hidrolik kapı kapatıcı kolu",
+            "gold_rank": 9
+          },
+          {
+            "tarif_id": "KAP-017-T09",
+            "tarif": "Basit uzun anahtarla kilitlenen, üstte kapı kolu kare deliği altta anahtar deliği olan standart iç kapı kutusu hangisi?",
+            "tarif_tipi": "gundelik_konusma",
+            "gold_id": "KAP-017",
+            "gold_ad": "Oda kapısı gömme kilidi",
+            "pred1_id": "KAP-035",
+            "pred1_ad": "Aynalı kapı kolu",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "KAP-018-T09",
+            "tarif": "Üstte kapı kolu mili, altta ise anahtar yerine ince kare mandal deliği olan iç kapı mekanizması hangisi?",
+            "tarif_tipi": "gundelik_konusma",
+            "gold_id": "KAP-018",
+            "gold_ad": "WC gömme kilidi",
+            "pred1_id": "KAP-038",
+            "pred1_ad": "Kapı kolu mili",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "KAP-046-T10",
+            "tarif": "PVC balkon kapısı için pimapen balkon tutamağı istiyorum.",
+            "tarif_tipi": "yanlis_hatirlama",
+            "gold_id": "KAP-046",
+            "gold_ad": "Balkon kapısı dış çekme kolu",
+            "pred1_id": "KAP-047",
+            "pred1_ad": "Balkon kapısı çıtçıtı",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "KAP-049-T10",
+            "tarif": "Balkon kapısı için kahverengi pimapen kolu istiyorum.",
+            "tarif_tipi": "yanlis_hatirlama",
+            "gold_id": "KAP-049",
+            "gold_ad": "PVC pencere kolu",
+            "pred1_id": "KAP-046",
+            "pred1_ad": "Balkon kapısı dış çekme kolu",
+            "gold_rank": 4
+          },
+          {
+            "tarif_id": "KAP-052-T08",
+            "tarif": "Hem normal hem üstten açılan pimapen pencerenin üstündeki taşıyıcı eklemli metal parça kırıldı, yenisini arıyorum.",
+            "tarif_tipi": "problem_odakli",
+            "gold_id": "KAP-052",
+            "gold_ad": "Çift açılım makası",
+            "pred1_id": "KAP-055",
+            "pred1_ad": "Çift açılım üst menteşesi",
+            "gold_rank": 4
+          },
+          {
+            "tarif_id": "KAP-054-T08",
+            "tarif": "Üstten de açılabilen plastik pencerenin tüm ağırlığını taşıyan alt köşedeki mafsallı metal parça kırıldı.",
+            "tarif_tipi": "problem_odakli",
+            "gold_id": "KAP-054",
+            "gold_ad": "Çift açılım alt menteşesi",
+            "pred1_id": "KAP-055",
+            "pred1_ad": "Çift açılım üst menteşesi",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "KAP-059-T10",
+            "tarif": "Alt kat balkon kapısı için pencere sabitleme mandalı istiyorum.",
+            "tarif_tipi": "yanlis_hatirlama",
+            "gold_id": "KAP-059",
+            "gold_ad": "Pencere hırsızlık emniyet kilidi",
+            "pred1_id": "KAP-047",
+            "pred1_ad": "Balkon kapısı çıtçıtı",
+            "gold_rank": 3
+          },
+          {
+            "tarif_id": "KAP-073-T09",
+            "tarif": "Bir taban plakası, kayan küçük silindir çubuk ve karşılık halkasından oluşan klasik el kilidi hangisi?",
+            "tarif_tipi": "gundelik_konusma",
+            "gold_id": "KAP-073",
+            "gold_ad": "Yüzey tipi kapı sürgüsü",
+            "pred1_id": "KAP-032",
+            "pred1_ad": "Asma kilit halkası",
+            "gold_rank": null
+          },
+          {
+            "tarif_id": "MEK-013-T08",
+            "tarif": "Özel 35 mm matkap ucu olmadan sadece tornavida ve sunta vidasıyla takılabilen, kapağı yayla kapalı tutan yüzey montajlı menteşe lazım.",
+            "tarif_tipi": "problem_odakli",
+            "gold_id": "MEK-013",
+            "gold_ad": "Deliksiz kurbağa dolap menteşesi",
+            "pred1_id": "MEK-014",
+            "pred1_ad": "Bas-aç uyumlu yaysız veya ters yaylı tas menteşe",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "MEK-020-T09",
+            "tarif": "Çekmeceyi kapatıp sonuna kadar bastırınca kilitlenen, tekrar basınca dışarı atan bilyalı yan ray sistemi hangisi?",
+            "tarif_tipi": "gundelik_konusma",
+            "gold_id": "MEK-020",
+            "gold_ad": "Bas-aç teleskopik çekmece rayı",
+            "pred1_id": "MEK-019",
+            "pred1_ad": "Frenli teleskopik çekmece rayı",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "MEK-037-T10",
+            "tarif": "Yatak sandığı büyük menteşesi diye soruyorum, hani kalın çelik kollu olan",
+            "tarif_tipi": "yanlis_hatirlama",
+            "gold_id": "MEK-037",
+            "gold_ad": "Sandıklı yatak baza makası",
+            "pred1_id": "MEK-016",
+            "pred1_ad": "Kalın kapak tas menteşesi",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "MEK-039-T08",
+            "tarif": "Sandık kapağı bırakınca küt diye iniyor, ortadaki vidasını sıkınca yarıda duran bir destek lazım",
+            "tarif_tipi": "problem_odakli",
+            "gold_id": "MEK-039",
+            "gold_ad": "Ayarlı mekanik kalkar kapak makası",
+            "pred1_id": "MEK-037",
+            "pred1_ad": "Sandıklı yatak baza makası",
+            "gold_rank": null
+          },
+          {
+            "tarif_id": "MEK-042-T08",
+            "tarif": "Sekreterya masasının açılır kapağı hızla inip elimi sıkıştırıyor, inişini yumuşatan bir parça lazım",
+            "tarif_tipi": "problem_odakli",
+            "gold_id": "MEK-042",
+            "gold_ad": "Frenli düşer bar kapak makası",
+            "pred1_id": "MEK-043",
+            "pred1_ad": "Düşer kapak gizli bar menteşesi",
+            "gold_rank": 2
+          },
+          {
+            "tarif_id": "MEK-042-T10",
+            "tarif": "Aşağı açılan kapak amortisörü veya ters piston diye arıyorum",
+            "tarif_tipi": "yanlis_hatirlama",
+            "gold_id": "MEK-042",
+            "gold_ad": "Frenli düşer bar kapak makası",
+            "pred1_id": "MEK-034",
+            "pred1_ad": "Aşağı açılan ters gazlı bar pistonu",
+            "gold_rank": 4
+          },
+          {
+            "tarif_id": "MEK-043-T08",
+            "tarif": "Sekreterya dolabının öne açılan kapağı sarktı, yuvarlak oyuklara oturan eski menteşesi kırılmış",
+            "tarif_tipi": "problem_odakli",
+            "gold_id": "MEK-043",
+            "gold_ad": "Düşer kapak gizli bar menteşesi",
+            "pred1_id": "MEK-001",
+            "pred1_ad": "Düz tas menteşe",
+            "gold_rank": 2
+          }
+        ]
+      }
+    }
+  }
+}

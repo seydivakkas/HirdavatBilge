@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" role="img" aria-label="Delikli musluk salmastra contası">
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#E2E8F0" stroke-width="0.8"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="400" rx="18" fill="#F8FAFC"/>
+  <rect x="14" y="14" width="612" height="372" rx="14" fill="url(#grid)" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="14" y="14" width="612" height="48" rx="14" fill="#B45309"/>
+  <rect x="14" y="42" width="612" height="20" fill="#B45309"/>
+  <text x="34" y="44" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1" fill="#F8FAFC">CONTA &amp; SIZDIRMAZLIK</text>
+  <rect x="520" y="25" width="90" height="26" rx="13" fill="#FFFFFF" opacity="0.18"/>
+  <text x="565" y="43" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">CON-008</text>
+
+  <rect x="30" y="82" width="180" height="270" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <circle cx="110" cy="145" r="54" fill="none" stroke="#B45309" stroke-width="18"/><circle cx="110" cy="145" r="54" fill="none" stroke="#D97706" stroke-width="3" stroke-dasharray="8 6"/><line x1="45" y1="145" x2="175" y2="145" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <text x="120" y="330" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#64748B">TEKNİK ŞEMA KARTI</text>
+
+  <text x="236" y="134" font-family="DejaVu Sans, Arial, sans-serif" font-size="24" font-weight="700" fill="#0F172A">Delikli musluk salmastra</text>
+<text x="236" y="166" font-family="DejaVu Sans, Arial, sans-serif" font-size="24" font-weight="700" fill="#0F172A">contası</text>
+  <text x="236" y="204" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#475569">O-ring, fiber, kauçuk ve silikon</text>
+<text x="236" y="224" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#475569">contalar</text>
+  <text x="236" y="262" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#64748B">Halk adı: ortası delikli musluk lastiği, vidalı</text>
+
+  <line x1="236" y1="276" x2="604" y2="276" stroke="#CBD5E1" stroke-width="1"/>
+  <rect x="236" y="292" width="195" height="24" rx="12" fill="#FEF3C7" stroke="#D97706" stroke-width="1"/><text x="333.5" y="308" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#B45309">Malzeme: kauçuk / silikon</text><rect x="439" y="292" width="118" height="24" rx="12" fill="#FEF3C7" stroke="#D97706" stroke-width="1"/><text x="498.0" y="308" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#B45309">Vidalı / Dişli</text><rect x="236" y="324" width="90" height="24" rx="12" fill="#FEF3C7" stroke="#D97706" stroke-width="1"/><text x="281.0" y="340" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#B45309">Su temaslı</text><rect x="334" y="324" width="86" height="24" rx="12" fill="#FEF3C7" stroke="#D97706" stroke-width="1"/><text x="377.0" y="340" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#B45309">Hareketli</text>
+
+  <text x="604" y="374" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" fill="#94A3B8">Hırdavatçıya Ne Diyeceğim? · HirdavatTR-500</text>
+</svg>

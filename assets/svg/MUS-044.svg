@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" role="img" aria-label="Lavabo taşma deliği halkası">
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#E2E8F0" stroke-width="0.8"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="400" rx="18" fill="#F8FAFC"/>
+  <rect x="14" y="14" width="612" height="372" rx="14" fill="url(#grid)" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="14" y="14" width="612" height="48" rx="14" fill="#1D4ED8"/>
+  <rect x="14" y="42" width="612" height="20" fill="#1D4ED8"/>
+  <text x="34" y="44" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1" fill="#F8FAFC">MUSLUK &amp; TESİSAT</text>
+  <rect x="520" y="25" width="90" height="26" rx="13" fill="#FFFFFF" opacity="0.18"/>
+  <text x="565" y="43" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">MUS-044</text>
+
+  <rect x="30" y="82" width="180" height="270" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <path d="M68 188 L68 130 Q68 106 92 106 L160 106" fill="none" stroke="#1D4ED8" stroke-width="26" stroke-linecap="butt"/><rect x="50" y="176" width="36" height="14" rx="3" fill="#3B82F6"/><rect x="148" y="88" width="14" height="36" rx="3" fill="#3B82F6"/>
+  <text x="120" y="330" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#64748B">TEKNİK ŞEMA KARTI</text>
+
+  <text x="236" y="134" font-family="DejaVu Sans, Arial, sans-serif" font-size="24" font-weight="700" fill="#0F172A">Lavabo taşma deliği</text>
+<text x="236" y="166" font-family="DejaVu Sans, Arial, sans-serif" font-size="24" font-weight="700" fill="#0F172A">halkası</text>
+  <text x="236" y="204" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#475569">Sifon, gider ve süzgeçler</text>
+  <text x="236" y="242" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#64748B">Halk adı: Lavabo su taşma kapağı, Seramik taşma</text>
+
+  <line x1="236" y1="276" x2="604" y2="276" stroke="#CBD5E1" stroke-width="1"/>
+  <rect x="236" y="292" width="132" height="24" rx="12" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1"/><text x="302.0" y="308" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1D4ED8">Malzeme: plastik</text><rect x="376" y="292" width="139" height="24" rx="12" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1"/><text x="445.5" y="308" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1D4ED8">Geçmeli / Klipsli</text><rect x="523" y="292" width="90" height="24" rx="12" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1"/><text x="568.0" y="308" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1D4ED8">Su temaslı</text><rect x="236" y="324" width="86" height="24" rx="12" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1"/><text x="279.0" y="340" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1D4ED8">Sabit</text>
+
+  <text x="604" y="374" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" fill="#94A3B8">Hırdavatçıya Ne Diyeceğim? · HirdavatTR-500</text>
+</svg>

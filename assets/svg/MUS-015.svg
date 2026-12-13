@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" role="img" aria-label="Duş başlığı askısı">
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#E2E8F0" stroke-width="0.8"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="400" rx="18" fill="#F8FAFC"/>
+  <rect x="14" y="14" width="612" height="372" rx="14" fill="url(#grid)" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="14" y="14" width="612" height="48" rx="14" fill="#1D4ED8"/>
+  <rect x="14" y="42" width="612" height="20" fill="#1D4ED8"/>
+  <text x="34" y="44" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1" fill="#F8FAFC">MUSLUK &amp; TESİSAT</text>
+  <rect x="520" y="25" width="90" height="26" rx="13" fill="#FFFFFF" opacity="0.18"/>
+  <text x="565" y="43" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">MUS-015</text>
+
+  <rect x="30" y="82" width="180" height="270" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="82" y="114" width="56" height="72" rx="10" fill="#1D4ED8"/><rect x="98" y="88" width="24" height="30" rx="4" fill="#3B82F6"/><circle cx="98" cy="166" r="7" fill="#FFFFFF"/><circle cx="122" cy="166" r="7" fill="#FFFFFF"/>
+  <text x="120" y="330" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#64748B">TEKNİK ŞEMA KARTI</text>
+
+  <text x="236" y="134" font-family="DejaVu Sans, Arial, sans-serif" font-size="24" font-weight="700" fill="#0F172A">Duş başlığı askısı</text>
+  <text x="236" y="172" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#475569">Batarya içi ve ucu</text>
+  <text x="236" y="210" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#64748B">Halk adı: Duş mafsalı, Duş ahize tutucu</text>
+
+  <line x1="236" y1="276" x2="604" y2="276" stroke="#CBD5E1" stroke-width="1"/>
+  <rect x="236" y="292" width="132" height="24" rx="12" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1"/><text x="302.0" y="308" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1D4ED8">Malzeme: plastik</text><rect x="376" y="292" width="118" height="24" rx="12" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1"/><text x="435.0" y="308" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1D4ED8">Vidalı / Dişli</text><rect x="502" y="292" width="90" height="24" rx="12" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1"/><text x="547.0" y="308" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1D4ED8">Su temaslı</text><rect x="236" y="324" width="86" height="24" rx="12" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1"/><text x="279.0" y="340" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1D4ED8">Hareketli</text>
+
+  <text x="604" y="374" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" fill="#94A3B8">Hırdavatçıya Ne Diyeceğim? · HirdavatTR-500</text>
+</svg>

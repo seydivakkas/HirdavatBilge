@@ -1,0 +1,4510 @@
+{
+  "updated_at_utc": "2026-12-13T11:08:00.510726+00:00",
+  "total_parts": 500,
+  "photo_count": 0,
+  "svg_card_count": 500,
+  "missing_count": 0,
+  "missing_ids": [],
+  "items": {
+    "CON-001": {
+      "parca_id": "CON-001",
+      "rel_path": "assets/svg/CON-001.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "CON-002": {
+      "parca_id": "CON-002",
+      "rel_path": "assets/svg/CON-002.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "CON-003": {
+      "parca_id": "CON-003",
+      "rel_path": "assets/svg/CON-003.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "CON-004": {
+      "parca_id": "CON-004",
+      "rel_path": "assets/svg/CON-004.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "CON-005": {
+      "parca_id": "CON-005",
+      "rel_path": "assets/svg/CON-005.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "CON-006": {
+      "parca_id": "CON-006",
+      "rel_path": "assets/svg/CON-006.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "CON-007": {
+      "parca_id": "CON-007",
+      "rel_path": "assets/svg/CON-007.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "CON-008": {
+      "parca_id": "CON-008",
+      "rel_path": "assets/svg/CON-008.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "CON-009": {
+      "parca_id": "CON-009",
+      "rel_path": "assets/svg/CON-009.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "CON-010": {
+      "parca_id": "CON-010",
+      "rel_path": "assets/svg/CON-010.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "CON-011": {
+      "parca_id": "CON-011",
+      "rel_path": "assets/svg/CON-011.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "CON-012": {
+      "parca_id": "CON-012",
+      "rel_path": "assets/svg/CON-012.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "CON-013": {
+      "parca_id": "CON-013",
+      "rel_path": "assets/svg/CON-013.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "CON-014": {
+      "parca_id": "CON-014",
+      "rel_path": "assets/svg/CON-014.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "CON-015": {
+      "parca_id": "CON-015",
+      "rel_path": "assets/svg/CON-015.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "CON-016": {
+      "parca_id": "CON-016",
+      "rel_path": "assets/svg/CON-016.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "CON-017": {
+      "parca_id": "CON-017",
+      "rel_path": "assets/svg/CON-017.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "CON-018": {
+      "parca_id": "CON-018",
+      "rel_path": "assets/svg/CON-018.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "CON-019": {
+      "parca_id": "CON-019",
+      "rel_path": "assets/svg/CON-019.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "CON-020": {
+      "parca_id": "CON-020",
+      "rel_path": "assets/svg/CON-020.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "CON-021": {
+      "parca_id": "CON-021",
+      "rel_path": "assets/svg/CON-021.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "CON-022": {
+      "parca_id": "CON-022",
+      "rel_path": "assets/svg/CON-022.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "CON-023": {
+      "parca_id": "CON-023",
+      "rel_path": "assets/svg/CON-023.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "CON-024": {
+      "parca_id": "CON-024",
+      "rel_path": "assets/svg/CON-024.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "CON-025": {
+      "parca_id": "CON-025",
+      "rel_path": "assets/svg/CON-025.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "CON-026": {
+      "parca_id": "CON-026",
+      "rel_path": "assets/svg/CON-026.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "CON-027": {
+      "parca_id": "CON-027",
+      "rel_path": "assets/svg/CON-027.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "CON-028": {
+      "parca_id": "CON-028",
+      "rel_path": "assets/svg/CON-028.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "CON-029": {
+      "parca_id": "CON-029",
+      "rel_path": "assets/svg/CON-029.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "CON-030": {
+      "parca_id": "CON-030",
+      "rel_path": "assets/svg/CON-030.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "CON-031": {
+      "parca_id": "CON-031",
+      "rel_path": "assets/svg/CON-031.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "CON-032": {
+      "parca_id": "CON-032",
+      "rel_path": "assets/svg/CON-032.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "CON-033": {
+      "parca_id": "CON-033",
+      "rel_path": "assets/svg/CON-033.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "CON-034": {
+      "parca_id": "CON-034",
+      "rel_path": "assets/svg/CON-034.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "CON-035": {
+      "parca_id": "CON-035",
+      "rel_path": "assets/svg/CON-035.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "CON-036": {
+      "parca_id": "CON-036",
+      "rel_path": "assets/svg/CON-036.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "CON-037": {
+      "parca_id": "CON-037",
+      "rel_path": "assets/svg/CON-037.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "CON-038": {
+      "parca_id": "CON-038",
+      "rel_path": "assets/svg/CON-038.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "CON-039": {
+      "parca_id": "CON-039",
+      "rel_path": "assets/svg/CON-039.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "CON-040": {
+      "parca_id": "CON-040",
+      "rel_path": "assets/svg/CON-040.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "CON-041": {
+      "parca_id": "CON-041",
+      "rel_path": "assets/svg/CON-041.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "CON-042": {
+      "parca_id": "CON-042",
+      "rel_path": "assets/svg/CON-042.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "CON-043": {
+      "parca_id": "CON-043",
+      "rel_path": "assets/svg/CON-043.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "CON-044": {
+      "parca_id": "CON-044",
+      "rel_path": "assets/svg/CON-044.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "CON-045": {
+      "parca_id": "CON-045",
+      "rel_path": "assets/svg/CON-045.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "CON-046": {
+      "parca_id": "CON-046",
+      "rel_path": "assets/svg/CON-046.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "CON-047": {
+      "parca_id": "CON-047",
+      "rel_path": "assets/svg/CON-047.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "CON-048": {
+      "parca_id": "CON-048",
+      "rel_path": "assets/svg/CON-048.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "CON-049": {
+      "parca_id": "CON-049",
+      "rel_path": "assets/svg/CON-049.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "CON-050": {
+      "parca_id": "CON-050",
+      "rel_path": "assets/svg/CON-050.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-001": {
+      "parca_id": "KAP-001",
+      "rel_path": "assets/svg/KAP-001.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-002": {
+      "parca_id": "KAP-002",
+      "rel_path": "assets/svg/KAP-002.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-003": {
+      "parca_id": "KAP-003",
+      "rel_path": "assets/svg/KAP-003.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-004": {
+      "parca_id": "KAP-004",
+      "rel_path": "assets/svg/KAP-004.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-005": {
+      "parca_id": "KAP-005",
+      "rel_path": "assets/svg/KAP-005.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-006": {
+      "parca_id": "KAP-006",
+      "rel_path": "assets/svg/KAP-006.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-007": {
+      "parca_id": "KAP-007",
+      "rel_path": "assets/svg/KAP-007.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-008": {
+      "parca_id": "KAP-008",
+      "rel_path": "assets/svg/KAP-008.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-009": {
+      "parca_id": "KAP-009",
+      "rel_path": "assets/svg/KAP-009.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-010": {
+      "parca_id": "KAP-010",
+      "rel_path": "assets/svg/KAP-010.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-011": {
+      "parca_id": "KAP-011",
+      "rel_path": "assets/svg/KAP-011.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-012": {
+      "parca_id": "KAP-012",
+      "rel_path": "assets/svg/KAP-012.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-013": {
+      "parca_id": "KAP-013",
+      "rel_path": "assets/svg/KAP-013.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-014": {
+      "parca_id": "KAP-014",
+      "rel_path": "assets/svg/KAP-014.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-015": {
+      "parca_id": "KAP-015",
+      "rel_path": "assets/svg/KAP-015.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-016": {
+      "parca_id": "KAP-016",
+      "rel_path": "assets/svg/KAP-016.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-017": {
+      "parca_id": "KAP-017",
+      "rel_path": "assets/svg/KAP-017.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-018": {
+      "parca_id": "KAP-018",
+      "rel_path": "assets/svg/KAP-018.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-019": {
+      "parca_id": "KAP-019",
+      "rel_path": "assets/svg/KAP-019.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-020": {
+      "parca_id": "KAP-020",
+      "rel_path": "assets/svg/KAP-020.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-021": {
+      "parca_id": "KAP-021",
+      "rel_path": "assets/svg/KAP-021.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-022": {
+      "parca_id": "KAP-022",
+      "rel_path": "assets/svg/KAP-022.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-023": {
+      "parca_id": "KAP-023",
+      "rel_path": "assets/svg/KAP-023.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-024": {
+      "parca_id": "KAP-024",
+      "rel_path": "assets/svg/KAP-024.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-025": {
+      "parca_id": "KAP-025",
+      "rel_path": "assets/svg/KAP-025.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-026": {
+      "parca_id": "KAP-026",
+      "rel_path": "assets/svg/KAP-026.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-027": {
+      "parca_id": "KAP-027",
+      "rel_path": "assets/svg/KAP-027.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-028": {
+      "parca_id": "KAP-028",
+      "rel_path": "assets/svg/KAP-028.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-029": {
+      "parca_id": "KAP-029",
+      "rel_path": "assets/svg/KAP-029.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-030": {
+      "parca_id": "KAP-030",
+      "rel_path": "assets/svg/KAP-030.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-031": {
+      "parca_id": "KAP-031",
+      "rel_path": "assets/svg/KAP-031.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-032": {
+      "parca_id": "KAP-032",
+      "rel_path": "assets/svg/KAP-032.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-033": {
+      "parca_id": "KAP-033",
+      "rel_path": "assets/svg/KAP-033.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-034": {
+      "parca_id": "KAP-034",
+      "rel_path": "assets/svg/KAP-034.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-035": {
+      "parca_id": "KAP-035",
+      "rel_path": "assets/svg/KAP-035.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-036": {
+      "parca_id": "KAP-036",
+      "rel_path": "assets/svg/KAP-036.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-037": {
+      "parca_id": "KAP-037",
+      "rel_path": "assets/svg/KAP-037.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-038": {
+      "parca_id": "KAP-038",
+      "rel_path": "assets/svg/KAP-038.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-039": {
+      "parca_id": "KAP-039",
+      "rel_path": "assets/svg/KAP-039.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-040": {
+      "parca_id": "KAP-040",
+      "rel_path": "assets/svg/KAP-040.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-041": {
+      "parca_id": "KAP-041",
+      "rel_path": "assets/svg/KAP-041.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-042": {
+      "parca_id": "KAP-042",
+      "rel_path": "assets/svg/KAP-042.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-043": {
+      "parca_id": "KAP-043",
+      "rel_path": "assets/svg/KAP-043.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-044": {
+      "parca_id": "KAP-044",
+      "rel_path": "assets/svg/KAP-044.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-045": {
+      "parca_id": "KAP-045",
+      "rel_path": "assets/svg/KAP-045.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-046": {
+      "parca_id": "KAP-046",
+      "rel_path": "assets/svg/KAP-046.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-047": {
+      "parca_id": "KAP-047",
+      "rel_path": "assets/svg/KAP-047.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-048": {
+      "parca_id": "KAP-048",
+      "rel_path": "assets/svg/KAP-048.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-049": {
+      "parca_id": "KAP-049",
+      "rel_path": "assets/svg/KAP-049.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-050": {
+      "parca_id": "KAP-050",
+      "rel_path": "assets/svg/KAP-050.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-051": {
+      "parca_id": "KAP-051",
+      "rel_path": "assets/svg/KAP-051.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-052": {
+      "parca_id": "KAP-052",
+      "rel_path": "assets/svg/KAP-052.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-053": {
+      "parca_id": "KAP-053",
+      "rel_path": "assets/svg/KAP-053.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-054": {
+      "parca_id": "KAP-054",
+      "rel_path": "assets/svg/KAP-054.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-055": {
+      "parca_id": "KAP-055",
+      "rel_path": "assets/svg/KAP-055.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-056": {
+      "parca_id": "KAP-056",
+      "rel_path": "assets/svg/KAP-056.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-057": {
+      "parca_id": "KAP-057",
+      "rel_path": "assets/svg/KAP-057.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-058": {
+      "parca_id": "KAP-058",
+      "rel_path": "assets/svg/KAP-058.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-059": {
+      "parca_id": "KAP-059",
+      "rel_path": "assets/svg/KAP-059.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-060": {
+      "parca_id": "KAP-060",
+      "rel_path": "assets/svg/KAP-060.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-061": {
+      "parca_id": "KAP-061",
+      "rel_path": "assets/svg/KAP-061.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-062": {
+      "parca_id": "KAP-062",
+      "rel_path": "assets/svg/KAP-062.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-063": {
+      "parca_id": "KAP-063",
+      "rel_path": "assets/svg/KAP-063.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-064": {
+      "parca_id": "KAP-064",
+      "rel_path": "assets/svg/KAP-064.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-065": {
+      "parca_id": "KAP-065",
+      "rel_path": "assets/svg/KAP-065.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-066": {
+      "parca_id": "KAP-066",
+      "rel_path": "assets/svg/KAP-066.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-067": {
+      "parca_id": "KAP-067",
+      "rel_path": "assets/svg/KAP-067.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-068": {
+      "parca_id": "KAP-068",
+      "rel_path": "assets/svg/KAP-068.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-069": {
+      "parca_id": "KAP-069",
+      "rel_path": "assets/svg/KAP-069.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-070": {
+      "parca_id": "KAP-070",
+      "rel_path": "assets/svg/KAP-070.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-071": {
+      "parca_id": "KAP-071",
+      "rel_path": "assets/svg/KAP-071.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-072": {
+      "parca_id": "KAP-072",
+      "rel_path": "assets/svg/KAP-072.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-073": {
+      "parca_id": "KAP-073",
+      "rel_path": "assets/svg/KAP-073.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-074": {
+      "parca_id": "KAP-074",
+      "rel_path": "assets/svg/KAP-074.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-075": {
+      "parca_id": "KAP-075",
+      "rel_path": "assets/svg/KAP-075.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-076": {
+      "parca_id": "KAP-076",
+      "rel_path": "assets/svg/KAP-076.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-077": {
+      "parca_id": "KAP-077",
+      "rel_path": "assets/svg/KAP-077.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-078": {
+      "parca_id": "KAP-078",
+      "rel_path": "assets/svg/KAP-078.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-079": {
+      "parca_id": "KAP-079",
+      "rel_path": "assets/svg/KAP-079.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "KAP-080": {
+      "parca_id": "KAP-080",
+      "rel_path": "assets/svg/KAP-080.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-001": {
+      "parca_id": "MEK-001",
+      "rel_path": "assets/svg/MEK-001.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-002": {
+      "parca_id": "MEK-002",
+      "rel_path": "assets/svg/MEK-002.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-003": {
+      "parca_id": "MEK-003",
+      "rel_path": "assets/svg/MEK-003.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-004": {
+      "parca_id": "MEK-004",
+      "rel_path": "assets/svg/MEK-004.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-005": {
+      "parca_id": "MEK-005",
+      "rel_path": "assets/svg/MEK-005.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-006": {
+      "parca_id": "MEK-006",
+      "rel_path": "assets/svg/MEK-006.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-007": {
+      "parca_id": "MEK-007",
+      "rel_path": "assets/svg/MEK-007.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-008": {
+      "parca_id": "MEK-008",
+      "rel_path": "assets/svg/MEK-008.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-009": {
+      "parca_id": "MEK-009",
+      "rel_path": "assets/svg/MEK-009.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-010": {
+      "parca_id": "MEK-010",
+      "rel_path": "assets/svg/MEK-010.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-011": {
+      "parca_id": "MEK-011",
+      "rel_path": "assets/svg/MEK-011.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-012": {
+      "parca_id": "MEK-012",
+      "rel_path": "assets/svg/MEK-012.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-013": {
+      "parca_id": "MEK-013",
+      "rel_path": "assets/svg/MEK-013.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-014": {
+      "parca_id": "MEK-014",
+      "rel_path": "assets/svg/MEK-014.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-015": {
+      "parca_id": "MEK-015",
+      "rel_path": "assets/svg/MEK-015.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-016": {
+      "parca_id": "MEK-016",
+      "rel_path": "assets/svg/MEK-016.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-017": {
+      "parca_id": "MEK-017",
+      "rel_path": "assets/svg/MEK-017.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-018": {
+      "parca_id": "MEK-018",
+      "rel_path": "assets/svg/MEK-018.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-019": {
+      "parca_id": "MEK-019",
+      "rel_path": "assets/svg/MEK-019.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-020": {
+      "parca_id": "MEK-020",
+      "rel_path": "assets/svg/MEK-020.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-021": {
+      "parca_id": "MEK-021",
+      "rel_path": "assets/svg/MEK-021.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-022": {
+      "parca_id": "MEK-022",
+      "rel_path": "assets/svg/MEK-022.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-023": {
+      "parca_id": "MEK-023",
+      "rel_path": "assets/svg/MEK-023.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-024": {
+      "parca_id": "MEK-024",
+      "rel_path": "assets/svg/MEK-024.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-025": {
+      "parca_id": "MEK-025",
+      "rel_path": "assets/svg/MEK-025.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-026": {
+      "parca_id": "MEK-026",
+      "rel_path": "assets/svg/MEK-026.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-027": {
+      "parca_id": "MEK-027",
+      "rel_path": "assets/svg/MEK-027.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-028": {
+      "parca_id": "MEK-028",
+      "rel_path": "assets/svg/MEK-028.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-029": {
+      "parca_id": "MEK-029",
+      "rel_path": "assets/svg/MEK-029.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-030": {
+      "parca_id": "MEK-030",
+      "rel_path": "assets/svg/MEK-030.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-031": {
+      "parca_id": "MEK-031",
+      "rel_path": "assets/svg/MEK-031.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-032": {
+      "parca_id": "MEK-032",
+      "rel_path": "assets/svg/MEK-032.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-033": {
+      "parca_id": "MEK-033",
+      "rel_path": "assets/svg/MEK-033.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-034": {
+      "parca_id": "MEK-034",
+      "rel_path": "assets/svg/MEK-034.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-035": {
+      "parca_id": "MEK-035",
+      "rel_path": "assets/svg/MEK-035.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-036": {
+      "parca_id": "MEK-036",
+      "rel_path": "assets/svg/MEK-036.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-037": {
+      "parca_id": "MEK-037",
+      "rel_path": "assets/svg/MEK-037.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-038": {
+      "parca_id": "MEK-038",
+      "rel_path": "assets/svg/MEK-038.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-039": {
+      "parca_id": "MEK-039",
+      "rel_path": "assets/svg/MEK-039.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-040": {
+      "parca_id": "MEK-040",
+      "rel_path": "assets/svg/MEK-040.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-041": {
+      "parca_id": "MEK-041",
+      "rel_path": "assets/svg/MEK-041.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-042": {
+      "parca_id": "MEK-042",
+      "rel_path": "assets/svg/MEK-042.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-043": {
+      "parca_id": "MEK-043",
+      "rel_path": "assets/svg/MEK-043.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-044": {
+      "parca_id": "MEK-044",
+      "rel_path": "assets/svg/MEK-044.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-045": {
+      "parca_id": "MEK-045",
+      "rel_path": "assets/svg/MEK-045.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-046": {
+      "parca_id": "MEK-046",
+      "rel_path": "assets/svg/MEK-046.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-047": {
+      "parca_id": "MEK-047",
+      "rel_path": "assets/svg/MEK-047.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-048": {
+      "parca_id": "MEK-048",
+      "rel_path": "assets/svg/MEK-048.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-049": {
+      "parca_id": "MEK-049",
+      "rel_path": "assets/svg/MEK-049.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-050": {
+      "parca_id": "MEK-050",
+      "rel_path": "assets/svg/MEK-050.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-051": {
+      "parca_id": "MEK-051",
+      "rel_path": "assets/svg/MEK-051.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-052": {
+      "parca_id": "MEK-052",
+      "rel_path": "assets/svg/MEK-052.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-053": {
+      "parca_id": "MEK-053",
+      "rel_path": "assets/svg/MEK-053.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-054": {
+      "parca_id": "MEK-054",
+      "rel_path": "assets/svg/MEK-054.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-055": {
+      "parca_id": "MEK-055",
+      "rel_path": "assets/svg/MEK-055.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-056": {
+      "parca_id": "MEK-056",
+      "rel_path": "assets/svg/MEK-056.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-057": {
+      "parca_id": "MEK-057",
+      "rel_path": "assets/svg/MEK-057.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-058": {
+      "parca_id": "MEK-058",
+      "rel_path": "assets/svg/MEK-058.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-059": {
+      "parca_id": "MEK-059",
+      "rel_path": "assets/svg/MEK-059.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-060": {
+      "parca_id": "MEK-060",
+      "rel_path": "assets/svg/MEK-060.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-061": {
+      "parca_id": "MEK-061",
+      "rel_path": "assets/svg/MEK-061.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-062": {
+      "parca_id": "MEK-062",
+      "rel_path": "assets/svg/MEK-062.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-063": {
+      "parca_id": "MEK-063",
+      "rel_path": "assets/svg/MEK-063.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-064": {
+      "parca_id": "MEK-064",
+      "rel_path": "assets/svg/MEK-064.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-065": {
+      "parca_id": "MEK-065",
+      "rel_path": "assets/svg/MEK-065.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-066": {
+      "parca_id": "MEK-066",
+      "rel_path": "assets/svg/MEK-066.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-067": {
+      "parca_id": "MEK-067",
+      "rel_path": "assets/svg/MEK-067.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-068": {
+      "parca_id": "MEK-068",
+      "rel_path": "assets/svg/MEK-068.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-069": {
+      "parca_id": "MEK-069",
+      "rel_path": "assets/svg/MEK-069.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MEK-070": {
+      "parca_id": "MEK-070",
+      "rel_path": "assets/svg/MEK-070.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-001": {
+      "parca_id": "MOB-001",
+      "rel_path": "assets/svg/MOB-001.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-002": {
+      "parca_id": "MOB-002",
+      "rel_path": "assets/svg/MOB-002.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-003": {
+      "parca_id": "MOB-003",
+      "rel_path": "assets/svg/MOB-003.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-004": {
+      "parca_id": "MOB-004",
+      "rel_path": "assets/svg/MOB-004.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-005": {
+      "parca_id": "MOB-005",
+      "rel_path": "assets/svg/MOB-005.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-006": {
+      "parca_id": "MOB-006",
+      "rel_path": "assets/svg/MOB-006.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-007": {
+      "parca_id": "MOB-007",
+      "rel_path": "assets/svg/MOB-007.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-008": {
+      "parca_id": "MOB-008",
+      "rel_path": "assets/svg/MOB-008.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-009": {
+      "parca_id": "MOB-009",
+      "rel_path": "assets/svg/MOB-009.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-010": {
+      "parca_id": "MOB-010",
+      "rel_path": "assets/svg/MOB-010.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-011": {
+      "parca_id": "MOB-011",
+      "rel_path": "assets/svg/MOB-011.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-012": {
+      "parca_id": "MOB-012",
+      "rel_path": "assets/svg/MOB-012.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-013": {
+      "parca_id": "MOB-013",
+      "rel_path": "assets/svg/MOB-013.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-014": {
+      "parca_id": "MOB-014",
+      "rel_path": "assets/svg/MOB-014.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-015": {
+      "parca_id": "MOB-015",
+      "rel_path": "assets/svg/MOB-015.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-016": {
+      "parca_id": "MOB-016",
+      "rel_path": "assets/svg/MOB-016.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-017": {
+      "parca_id": "MOB-017",
+      "rel_path": "assets/svg/MOB-017.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-018": {
+      "parca_id": "MOB-018",
+      "rel_path": "assets/svg/MOB-018.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-019": {
+      "parca_id": "MOB-019",
+      "rel_path": "assets/svg/MOB-019.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-020": {
+      "parca_id": "MOB-020",
+      "rel_path": "assets/svg/MOB-020.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-021": {
+      "parca_id": "MOB-021",
+      "rel_path": "assets/svg/MOB-021.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-022": {
+      "parca_id": "MOB-022",
+      "rel_path": "assets/svg/MOB-022.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-023": {
+      "parca_id": "MOB-023",
+      "rel_path": "assets/svg/MOB-023.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-024": {
+      "parca_id": "MOB-024",
+      "rel_path": "assets/svg/MOB-024.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-025": {
+      "parca_id": "MOB-025",
+      "rel_path": "assets/svg/MOB-025.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-026": {
+      "parca_id": "MOB-026",
+      "rel_path": "assets/svg/MOB-026.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-027": {
+      "parca_id": "MOB-027",
+      "rel_path": "assets/svg/MOB-027.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-028": {
+      "parca_id": "MOB-028",
+      "rel_path": "assets/svg/MOB-028.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-029": {
+      "parca_id": "MOB-029",
+      "rel_path": "assets/svg/MOB-029.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-030": {
+      "parca_id": "MOB-030",
+      "rel_path": "assets/svg/MOB-030.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-031": {
+      "parca_id": "MOB-031",
+      "rel_path": "assets/svg/MOB-031.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-032": {
+      "parca_id": "MOB-032",
+      "rel_path": "assets/svg/MOB-032.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-033": {
+      "parca_id": "MOB-033",
+      "rel_path": "assets/svg/MOB-033.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-034": {
+      "parca_id": "MOB-034",
+      "rel_path": "assets/svg/MOB-034.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-035": {
+      "parca_id": "MOB-035",
+      "rel_path": "assets/svg/MOB-035.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-036": {
+      "parca_id": "MOB-036",
+      "rel_path": "assets/svg/MOB-036.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-037": {
+      "parca_id": "MOB-037",
+      "rel_path": "assets/svg/MOB-037.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-038": {
+      "parca_id": "MOB-038",
+      "rel_path": "assets/svg/MOB-038.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-039": {
+      "parca_id": "MOB-039",
+      "rel_path": "assets/svg/MOB-039.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-040": {
+      "parca_id": "MOB-040",
+      "rel_path": "assets/svg/MOB-040.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-041": {
+      "parca_id": "MOB-041",
+      "rel_path": "assets/svg/MOB-041.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-042": {
+      "parca_id": "MOB-042",
+      "rel_path": "assets/svg/MOB-042.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-043": {
+      "parca_id": "MOB-043",
+      "rel_path": "assets/svg/MOB-043.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-044": {
+      "parca_id": "MOB-044",
+      "rel_path": "assets/svg/MOB-044.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-045": {
+      "parca_id": "MOB-045",
+      "rel_path": "assets/svg/MOB-045.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-046": {
+      "parca_id": "MOB-046",
+      "rel_path": "assets/svg/MOB-046.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-047": {
+      "parca_id": "MOB-047",
+      "rel_path": "assets/svg/MOB-047.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-048": {
+      "parca_id": "MOB-048",
+      "rel_path": "assets/svg/MOB-048.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-049": {
+      "parca_id": "MOB-049",
+      "rel_path": "assets/svg/MOB-049.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-050": {
+      "parca_id": "MOB-050",
+      "rel_path": "assets/svg/MOB-050.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-051": {
+      "parca_id": "MOB-051",
+      "rel_path": "assets/svg/MOB-051.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-052": {
+      "parca_id": "MOB-052",
+      "rel_path": "assets/svg/MOB-052.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-053": {
+      "parca_id": "MOB-053",
+      "rel_path": "assets/svg/MOB-053.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-054": {
+      "parca_id": "MOB-054",
+      "rel_path": "assets/svg/MOB-054.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-055": {
+      "parca_id": "MOB-055",
+      "rel_path": "assets/svg/MOB-055.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-056": {
+      "parca_id": "MOB-056",
+      "rel_path": "assets/svg/MOB-056.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-057": {
+      "parca_id": "MOB-057",
+      "rel_path": "assets/svg/MOB-057.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-058": {
+      "parca_id": "MOB-058",
+      "rel_path": "assets/svg/MOB-058.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-059": {
+      "parca_id": "MOB-059",
+      "rel_path": "assets/svg/MOB-059.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-060": {
+      "parca_id": "MOB-060",
+      "rel_path": "assets/svg/MOB-060.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-061": {
+      "parca_id": "MOB-061",
+      "rel_path": "assets/svg/MOB-061.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-062": {
+      "parca_id": "MOB-062",
+      "rel_path": "assets/svg/MOB-062.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-063": {
+      "parca_id": "MOB-063",
+      "rel_path": "assets/svg/MOB-063.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-064": {
+      "parca_id": "MOB-064",
+      "rel_path": "assets/svg/MOB-064.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-065": {
+      "parca_id": "MOB-065",
+      "rel_path": "assets/svg/MOB-065.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-066": {
+      "parca_id": "MOB-066",
+      "rel_path": "assets/svg/MOB-066.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-067": {
+      "parca_id": "MOB-067",
+      "rel_path": "assets/svg/MOB-067.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-068": {
+      "parca_id": "MOB-068",
+      "rel_path": "assets/svg/MOB-068.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-069": {
+      "parca_id": "MOB-069",
+      "rel_path": "assets/svg/MOB-069.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-070": {
+      "parca_id": "MOB-070",
+      "rel_path": "assets/svg/MOB-070.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-071": {
+      "parca_id": "MOB-071",
+      "rel_path": "assets/svg/MOB-071.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-072": {
+      "parca_id": "MOB-072",
+      "rel_path": "assets/svg/MOB-072.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-073": {
+      "parca_id": "MOB-073",
+      "rel_path": "assets/svg/MOB-073.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-074": {
+      "parca_id": "MOB-074",
+      "rel_path": "assets/svg/MOB-074.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-075": {
+      "parca_id": "MOB-075",
+      "rel_path": "assets/svg/MOB-075.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-076": {
+      "parca_id": "MOB-076",
+      "rel_path": "assets/svg/MOB-076.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-077": {
+      "parca_id": "MOB-077",
+      "rel_path": "assets/svg/MOB-077.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-078": {
+      "parca_id": "MOB-078",
+      "rel_path": "assets/svg/MOB-078.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-079": {
+      "parca_id": "MOB-079",
+      "rel_path": "assets/svg/MOB-079.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-080": {
+      "parca_id": "MOB-080",
+      "rel_path": "assets/svg/MOB-080.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-081": {
+      "parca_id": "MOB-081",
+      "rel_path": "assets/svg/MOB-081.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-082": {
+      "parca_id": "MOB-082",
+      "rel_path": "assets/svg/MOB-082.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-083": {
+      "parca_id": "MOB-083",
+      "rel_path": "assets/svg/MOB-083.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-084": {
+      "parca_id": "MOB-084",
+      "rel_path": "assets/svg/MOB-084.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-085": {
+      "parca_id": "MOB-085",
+      "rel_path": "assets/svg/MOB-085.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-086": {
+      "parca_id": "MOB-086",
+      "rel_path": "assets/svg/MOB-086.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-087": {
+      "parca_id": "MOB-087",
+      "rel_path": "assets/svg/MOB-087.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-088": {
+      "parca_id": "MOB-088",
+      "rel_path": "assets/svg/MOB-088.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-089": {
+      "parca_id": "MOB-089",
+      "rel_path": "assets/svg/MOB-089.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-090": {
+      "parca_id": "MOB-090",
+      "rel_path": "assets/svg/MOB-090.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-091": {
+      "parca_id": "MOB-091",
+      "rel_path": "assets/svg/MOB-091.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-092": {
+      "parca_id": "MOB-092",
+      "rel_path": "assets/svg/MOB-092.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-093": {
+      "parca_id": "MOB-093",
+      "rel_path": "assets/svg/MOB-093.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-094": {
+      "parca_id": "MOB-094",
+      "rel_path": "assets/svg/MOB-094.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-095": {
+      "parca_id": "MOB-095",
+      "rel_path": "assets/svg/MOB-095.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-096": {
+      "parca_id": "MOB-096",
+      "rel_path": "assets/svg/MOB-096.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-097": {
+      "parca_id": "MOB-097",
+      "rel_path": "assets/svg/MOB-097.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-098": {
+      "parca_id": "MOB-098",
+      "rel_path": "assets/svg/MOB-098.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-099": {
+      "parca_id": "MOB-099",
+      "rel_path": "assets/svg/MOB-099.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MOB-100": {
+      "parca_id": "MOB-100",
+      "rel_path": "assets/svg/MOB-100.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-001": {
+      "parca_id": "MUS-001",
+      "rel_path": "assets/svg/MUS-001.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-002": {
+      "parca_id": "MUS-002",
+      "rel_path": "assets/svg/MUS-002.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-003": {
+      "parca_id": "MUS-003",
+      "rel_path": "assets/svg/MUS-003.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-004": {
+      "parca_id": "MUS-004",
+      "rel_path": "assets/svg/MUS-004.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-005": {
+      "parca_id": "MUS-005",
+      "rel_path": "assets/svg/MUS-005.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-006": {
+      "parca_id": "MUS-006",
+      "rel_path": "assets/svg/MUS-006.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-007": {
+      "parca_id": "MUS-007",
+      "rel_path": "assets/svg/MUS-007.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-008": {
+      "parca_id": "MUS-008",
+      "rel_path": "assets/svg/MUS-008.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-009": {
+      "parca_id": "MUS-009",
+      "rel_path": "assets/svg/MUS-009.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-010": {
+      "parca_id": "MUS-010",
+      "rel_path": "assets/svg/MUS-010.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-011": {
+      "parca_id": "MUS-011",
+      "rel_path": "assets/svg/MUS-011.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-012": {
+      "parca_id": "MUS-012",
+      "rel_path": "assets/svg/MUS-012.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-013": {
+      "parca_id": "MUS-013",
+      "rel_path": "assets/svg/MUS-013.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-014": {
+      "parca_id": "MUS-014",
+      "rel_path": "assets/svg/MUS-014.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-015": {
+      "parca_id": "MUS-015",
+      "rel_path": "assets/svg/MUS-015.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-016": {
+      "parca_id": "MUS-016",
+      "rel_path": "assets/svg/MUS-016.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-017": {
+      "parca_id": "MUS-017",
+      "rel_path": "assets/svg/MUS-017.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-018": {
+      "parca_id": "MUS-018",
+      "rel_path": "assets/svg/MUS-018.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-019": {
+      "parca_id": "MUS-019",
+      "rel_path": "assets/svg/MUS-019.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-020": {
+      "parca_id": "MUS-020",
+      "rel_path": "assets/svg/MUS-020.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-021": {
+      "parca_id": "MUS-021",
+      "rel_path": "assets/svg/MUS-021.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-022": {
+      "parca_id": "MUS-022",
+      "rel_path": "assets/svg/MUS-022.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-023": {
+      "parca_id": "MUS-023",
+      "rel_path": "assets/svg/MUS-023.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-024": {
+      "parca_id": "MUS-024",
+      "rel_path": "assets/svg/MUS-024.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-025": {
+      "parca_id": "MUS-025",
+      "rel_path": "assets/svg/MUS-025.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-026": {
+      "parca_id": "MUS-026",
+      "rel_path": "assets/svg/MUS-026.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-027": {
+      "parca_id": "MUS-027",
+      "rel_path": "assets/svg/MUS-027.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-028": {
+      "parca_id": "MUS-028",
+      "rel_path": "assets/svg/MUS-028.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-029": {
+      "parca_id": "MUS-029",
+      "rel_path": "assets/svg/MUS-029.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-030": {
+      "parca_id": "MUS-030",
+      "rel_path": "assets/svg/MUS-030.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-031": {
+      "parca_id": "MUS-031",
+      "rel_path": "assets/svg/MUS-031.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-032": {
+      "parca_id": "MUS-032",
+      "rel_path": "assets/svg/MUS-032.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-033": {
+      "parca_id": "MUS-033",
+      "rel_path": "assets/svg/MUS-033.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-034": {
+      "parca_id": "MUS-034",
+      "rel_path": "assets/svg/MUS-034.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-035": {
+      "parca_id": "MUS-035",
+      "rel_path": "assets/svg/MUS-035.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-036": {
+      "parca_id": "MUS-036",
+      "rel_path": "assets/svg/MUS-036.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-037": {
+      "parca_id": "MUS-037",
+      "rel_path": "assets/svg/MUS-037.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-038": {
+      "parca_id": "MUS-038",
+      "rel_path": "assets/svg/MUS-038.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-039": {
+      "parca_id": "MUS-039",
+      "rel_path": "assets/svg/MUS-039.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-040": {
+      "parca_id": "MUS-040",
+      "rel_path": "assets/svg/MUS-040.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-041": {
+      "parca_id": "MUS-041",
+      "rel_path": "assets/svg/MUS-041.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-042": {
+      "parca_id": "MUS-042",
+      "rel_path": "assets/svg/MUS-042.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-043": {
+      "parca_id": "MUS-043",
+      "rel_path": "assets/svg/MUS-043.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-044": {
+      "parca_id": "MUS-044",
+      "rel_path": "assets/svg/MUS-044.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-045": {
+      "parca_id": "MUS-045",
+      "rel_path": "assets/svg/MUS-045.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-046": {
+      "parca_id": "MUS-046",
+      "rel_path": "assets/svg/MUS-046.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-047": {
+      "parca_id": "MUS-047",
+      "rel_path": "assets/svg/MUS-047.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-048": {
+      "parca_id": "MUS-048",
+      "rel_path": "assets/svg/MUS-048.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-049": {
+      "parca_id": "MUS-049",
+      "rel_path": "assets/svg/MUS-049.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-050": {
+      "parca_id": "MUS-050",
+      "rel_path": "assets/svg/MUS-050.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-051": {
+      "parca_id": "MUS-051",
+      "rel_path": "assets/svg/MUS-051.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-052": {
+      "parca_id": "MUS-052",
+      "rel_path": "assets/svg/MUS-052.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-053": {
+      "parca_id": "MUS-053",
+      "rel_path": "assets/svg/MUS-053.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-054": {
+      "parca_id": "MUS-054",
+      "rel_path": "assets/svg/MUS-054.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-055": {
+      "parca_id": "MUS-055",
+      "rel_path": "assets/svg/MUS-055.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-056": {
+      "parca_id": "MUS-056",
+      "rel_path": "assets/svg/MUS-056.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-057": {
+      "parca_id": "MUS-057",
+      "rel_path": "assets/svg/MUS-057.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-058": {
+      "parca_id": "MUS-058",
+      "rel_path": "assets/svg/MUS-058.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-059": {
+      "parca_id": "MUS-059",
+      "rel_path": "assets/svg/MUS-059.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-060": {
+      "parca_id": "MUS-060",
+      "rel_path": "assets/svg/MUS-060.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-061": {
+      "parca_id": "MUS-061",
+      "rel_path": "assets/svg/MUS-061.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-062": {
+      "parca_id": "MUS-062",
+      "rel_path": "assets/svg/MUS-062.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-063": {
+      "parca_id": "MUS-063",
+      "rel_path": "assets/svg/MUS-063.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-064": {
+      "parca_id": "MUS-064",
+      "rel_path": "assets/svg/MUS-064.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-065": {
+      "parca_id": "MUS-065",
+      "rel_path": "assets/svg/MUS-065.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-066": {
+      "parca_id": "MUS-066",
+      "rel_path": "assets/svg/MUS-066.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-067": {
+      "parca_id": "MUS-067",
+      "rel_path": "assets/svg/MUS-067.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-068": {
+      "parca_id": "MUS-068",
+      "rel_path": "assets/svg/MUS-068.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-069": {
+      "parca_id": "MUS-069",
+      "rel_path": "assets/svg/MUS-069.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-070": {
+      "parca_id": "MUS-070",
+      "rel_path": "assets/svg/MUS-070.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-071": {
+      "parca_id": "MUS-071",
+      "rel_path": "assets/svg/MUS-071.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-072": {
+      "parca_id": "MUS-072",
+      "rel_path": "assets/svg/MUS-072.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-073": {
+      "parca_id": "MUS-073",
+      "rel_path": "assets/svg/MUS-073.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-074": {
+      "parca_id": "MUS-074",
+      "rel_path": "assets/svg/MUS-074.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-075": {
+      "parca_id": "MUS-075",
+      "rel_path": "assets/svg/MUS-075.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-076": {
+      "parca_id": "MUS-076",
+      "rel_path": "assets/svg/MUS-076.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-077": {
+      "parca_id": "MUS-077",
+      "rel_path": "assets/svg/MUS-077.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-078": {
+      "parca_id": "MUS-078",
+      "rel_path": "assets/svg/MUS-078.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-079": {
+      "parca_id": "MUS-079",
+      "rel_path": "assets/svg/MUS-079.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-080": {
+      "parca_id": "MUS-080",
+      "rel_path": "assets/svg/MUS-080.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-081": {
+      "parca_id": "MUS-081",
+      "rel_path": "assets/svg/MUS-081.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-082": {
+      "parca_id": "MUS-082",
+      "rel_path": "assets/svg/MUS-082.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-083": {
+      "parca_id": "MUS-083",
+      "rel_path": "assets/svg/MUS-083.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-084": {
+      "parca_id": "MUS-084",
+      "rel_path": "assets/svg/MUS-084.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-085": {
+      "parca_id": "MUS-085",
+      "rel_path": "assets/svg/MUS-085.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-086": {
+      "parca_id": "MUS-086",
+      "rel_path": "assets/svg/MUS-086.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-087": {
+      "parca_id": "MUS-087",
+      "rel_path": "assets/svg/MUS-087.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-088": {
+      "parca_id": "MUS-088",
+      "rel_path": "assets/svg/MUS-088.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-089": {
+      "parca_id": "MUS-089",
+      "rel_path": "assets/svg/MUS-089.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-090": {
+      "parca_id": "MUS-090",
+      "rel_path": "assets/svg/MUS-090.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-091": {
+      "parca_id": "MUS-091",
+      "rel_path": "assets/svg/MUS-091.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-092": {
+      "parca_id": "MUS-092",
+      "rel_path": "assets/svg/MUS-092.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-093": {
+      "parca_id": "MUS-093",
+      "rel_path": "assets/svg/MUS-093.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-094": {
+      "parca_id": "MUS-094",
+      "rel_path": "assets/svg/MUS-094.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-095": {
+      "parca_id": "MUS-095",
+      "rel_path": "assets/svg/MUS-095.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-096": {
+      "parca_id": "MUS-096",
+      "rel_path": "assets/svg/MUS-096.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-097": {
+      "parca_id": "MUS-097",
+      "rel_path": "assets/svg/MUS-097.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-098": {
+      "parca_id": "MUS-098",
+      "rel_path": "assets/svg/MUS-098.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-099": {
+      "parca_id": "MUS-099",
+      "rel_path": "assets/svg/MUS-099.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "MUS-100": {
+      "parca_id": "MUS-100",
+      "rel_path": "assets/svg/MUS-100.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-001": {
+      "parca_id": "VID-001",
+      "rel_path": "assets/svg/VID-001.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-002": {
+      "parca_id": "VID-002",
+      "rel_path": "assets/svg/VID-002.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-003": {
+      "parca_id": "VID-003",
+      "rel_path": "assets/svg/VID-003.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-004": {
+      "parca_id": "VID-004",
+      "rel_path": "assets/svg/VID-004.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-005": {
+      "parca_id": "VID-005",
+      "rel_path": "assets/svg/VID-005.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-006": {
+      "parca_id": "VID-006",
+      "rel_path": "assets/svg/VID-006.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-007": {
+      "parca_id": "VID-007",
+      "rel_path": "assets/svg/VID-007.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-008": {
+      "parca_id": "VID-008",
+      "rel_path": "assets/svg/VID-008.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-009": {
+      "parca_id": "VID-009",
+      "rel_path": "assets/svg/VID-009.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-010": {
+      "parca_id": "VID-010",
+      "rel_path": "assets/svg/VID-010.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-011": {
+      "parca_id": "VID-011",
+      "rel_path": "assets/svg/VID-011.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-012": {
+      "parca_id": "VID-012",
+      "rel_path": "assets/svg/VID-012.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-013": {
+      "parca_id": "VID-013",
+      "rel_path": "assets/svg/VID-013.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-014": {
+      "parca_id": "VID-014",
+      "rel_path": "assets/svg/VID-014.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-015": {
+      "parca_id": "VID-015",
+      "rel_path": "assets/svg/VID-015.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-016": {
+      "parca_id": "VID-016",
+      "rel_path": "assets/svg/VID-016.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-017": {
+      "parca_id": "VID-017",
+      "rel_path": "assets/svg/VID-017.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-018": {
+      "parca_id": "VID-018",
+      "rel_path": "assets/svg/VID-018.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-019": {
+      "parca_id": "VID-019",
+      "rel_path": "assets/svg/VID-019.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-020": {
+      "parca_id": "VID-020",
+      "rel_path": "assets/svg/VID-020.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-021": {
+      "parca_id": "VID-021",
+      "rel_path": "assets/svg/VID-021.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-022": {
+      "parca_id": "VID-022",
+      "rel_path": "assets/svg/VID-022.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-023": {
+      "parca_id": "VID-023",
+      "rel_path": "assets/svg/VID-023.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-024": {
+      "parca_id": "VID-024",
+      "rel_path": "assets/svg/VID-024.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-025": {
+      "parca_id": "VID-025",
+      "rel_path": "assets/svg/VID-025.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-026": {
+      "parca_id": "VID-026",
+      "rel_path": "assets/svg/VID-026.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-027": {
+      "parca_id": "VID-027",
+      "rel_path": "assets/svg/VID-027.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-028": {
+      "parca_id": "VID-028",
+      "rel_path": "assets/svg/VID-028.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-029": {
+      "parca_id": "VID-029",
+      "rel_path": "assets/svg/VID-029.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-030": {
+      "parca_id": "VID-030",
+      "rel_path": "assets/svg/VID-030.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-031": {
+      "parca_id": "VID-031",
+      "rel_path": "assets/svg/VID-031.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-032": {
+      "parca_id": "VID-032",
+      "rel_path": "assets/svg/VID-032.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-033": {
+      "parca_id": "VID-033",
+      "rel_path": "assets/svg/VID-033.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-034": {
+      "parca_id": "VID-034",
+      "rel_path": "assets/svg/VID-034.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-035": {
+      "parca_id": "VID-035",
+      "rel_path": "assets/svg/VID-035.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-036": {
+      "parca_id": "VID-036",
+      "rel_path": "assets/svg/VID-036.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-037": {
+      "parca_id": "VID-037",
+      "rel_path": "assets/svg/VID-037.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-038": {
+      "parca_id": "VID-038",
+      "rel_path": "assets/svg/VID-038.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-039": {
+      "parca_id": "VID-039",
+      "rel_path": "assets/svg/VID-039.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-040": {
+      "parca_id": "VID-040",
+      "rel_path": "assets/svg/VID-040.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-041": {
+      "parca_id": "VID-041",
+      "rel_path": "assets/svg/VID-041.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-042": {
+      "parca_id": "VID-042",
+      "rel_path": "assets/svg/VID-042.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-043": {
+      "parca_id": "VID-043",
+      "rel_path": "assets/svg/VID-043.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-044": {
+      "parca_id": "VID-044",
+      "rel_path": "assets/svg/VID-044.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-045": {
+      "parca_id": "VID-045",
+      "rel_path": "assets/svg/VID-045.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-046": {
+      "parca_id": "VID-046",
+      "rel_path": "assets/svg/VID-046.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-047": {
+      "parca_id": "VID-047",
+      "rel_path": "assets/svg/VID-047.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-048": {
+      "parca_id": "VID-048",
+      "rel_path": "assets/svg/VID-048.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-049": {
+      "parca_id": "VID-049",
+      "rel_path": "assets/svg/VID-049.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-050": {
+      "parca_id": "VID-050",
+      "rel_path": "assets/svg/VID-050.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-051": {
+      "parca_id": "VID-051",
+      "rel_path": "assets/svg/VID-051.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-052": {
+      "parca_id": "VID-052",
+      "rel_path": "assets/svg/VID-052.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-053": {
+      "parca_id": "VID-053",
+      "rel_path": "assets/svg/VID-053.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-054": {
+      "parca_id": "VID-054",
+      "rel_path": "assets/svg/VID-054.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-055": {
+      "parca_id": "VID-055",
+      "rel_path": "assets/svg/VID-055.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-056": {
+      "parca_id": "VID-056",
+      "rel_path": "assets/svg/VID-056.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-057": {
+      "parca_id": "VID-057",
+      "rel_path": "assets/svg/VID-057.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-058": {
+      "parca_id": "VID-058",
+      "rel_path": "assets/svg/VID-058.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-059": {
+      "parca_id": "VID-059",
+      "rel_path": "assets/svg/VID-059.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-060": {
+      "parca_id": "VID-060",
+      "rel_path": "assets/svg/VID-060.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-061": {
+      "parca_id": "VID-061",
+      "rel_path": "assets/svg/VID-061.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-062": {
+      "parca_id": "VID-062",
+      "rel_path": "assets/svg/VID-062.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-063": {
+      "parca_id": "VID-063",
+      "rel_path": "assets/svg/VID-063.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-064": {
+      "parca_id": "VID-064",
+      "rel_path": "assets/svg/VID-064.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-065": {
+      "parca_id": "VID-065",
+      "rel_path": "assets/svg/VID-065.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-066": {
+      "parca_id": "VID-066",
+      "rel_path": "assets/svg/VID-066.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-067": {
+      "parca_id": "VID-067",
+      "rel_path": "assets/svg/VID-067.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-068": {
+      "parca_id": "VID-068",
+      "rel_path": "assets/svg/VID-068.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-069": {
+      "parca_id": "VID-069",
+      "rel_path": "assets/svg/VID-069.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-070": {
+      "parca_id": "VID-070",
+      "rel_path": "assets/svg/VID-070.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-071": {
+      "parca_id": "VID-071",
+      "rel_path": "assets/svg/VID-071.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-072": {
+      "parca_id": "VID-072",
+      "rel_path": "assets/svg/VID-072.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-073": {
+      "parca_id": "VID-073",
+      "rel_path": "assets/svg/VID-073.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-074": {
+      "parca_id": "VID-074",
+      "rel_path": "assets/svg/VID-074.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-075": {
+      "parca_id": "VID-075",
+      "rel_path": "assets/svg/VID-075.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-076": {
+      "parca_id": "VID-076",
+      "rel_path": "assets/svg/VID-076.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-077": {
+      "parca_id": "VID-077",
+      "rel_path": "assets/svg/VID-077.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-078": {
+      "parca_id": "VID-078",
+      "rel_path": "assets/svg/VID-078.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-079": {
+      "parca_id": "VID-079",
+      "rel_path": "assets/svg/VID-079.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-080": {
+      "parca_id": "VID-080",
+      "rel_path": "assets/svg/VID-080.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-081": {
+      "parca_id": "VID-081",
+      "rel_path": "assets/svg/VID-081.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-082": {
+      "parca_id": "VID-082",
+      "rel_path": "assets/svg/VID-082.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-083": {
+      "parca_id": "VID-083",
+      "rel_path": "assets/svg/VID-083.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-084": {
+      "parca_id": "VID-084",
+      "rel_path": "assets/svg/VID-084.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-085": {
+      "parca_id": "VID-085",
+      "rel_path": "assets/svg/VID-085.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-086": {
+      "parca_id": "VID-086",
+      "rel_path": "assets/svg/VID-086.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-087": {
+      "parca_id": "VID-087",
+      "rel_path": "assets/svg/VID-087.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-088": {
+      "parca_id": "VID-088",
+      "rel_path": "assets/svg/VID-088.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-089": {
+      "parca_id": "VID-089",
+      "rel_path": "assets/svg/VID-089.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-090": {
+      "parca_id": "VID-090",
+      "rel_path": "assets/svg/VID-090.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-091": {
+      "parca_id": "VID-091",
+      "rel_path": "assets/svg/VID-091.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-092": {
+      "parca_id": "VID-092",
+      "rel_path": "assets/svg/VID-092.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-093": {
+      "parca_id": "VID-093",
+      "rel_path": "assets/svg/VID-093.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-094": {
+      "parca_id": "VID-094",
+      "rel_path": "assets/svg/VID-094.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-095": {
+      "parca_id": "VID-095",
+      "rel_path": "assets/svg/VID-095.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-096": {
+      "parca_id": "VID-096",
+      "rel_path": "assets/svg/VID-096.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-097": {
+      "parca_id": "VID-097",
+      "rel_path": "assets/svg/VID-097.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-098": {
+      "parca_id": "VID-098",
+      "rel_path": "assets/svg/VID-098.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-099": {
+      "parca_id": "VID-099",
+      "rel_path": "assets/svg/VID-099.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    },
+    "VID-100": {
+      "parca_id": "VID-100",
+      "rel_path": "assets/svg/VID-100.svg",
+      "media_type": "svg_card",
+      "width": 640,
+      "height": 400,
+      "license": "CC0-1.0",
+      "attribution": "HirdavatBilge Teknik Kart"
+    }
+  }
+}
