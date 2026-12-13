@@ -1,14 +1,14 @@
 ---
 title: Hırdavatçıya Ne Diyeceğim?
 emoji: 🔧
-colorFrom: teal
-colorTo: slate
+colorFrom: green
+colorTo: gray
 sdk: gradio
 sdk_version: 5.0.0
 app_file: app.py
 pinned: false
 license: other
-short_description: Adını bilmiyorsan tarif et. BİLGE 1B + BM25 + Information Gain ile 500 hırdavat parçası.
+short_description: Adını bilmiyorsan tarif et. BİLGE 1B + BM25 + IG (500 parça)
 ---
 
 # Hırdavatçıya Ne Diyeceğim? (`HirdavatBilge`)
@@ -16,6 +16,8 @@ short_description: Adını bilmiyorsan tarif et. BİLGE 1B + BM25 + Information 
 ![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-red?style=flat-square)
 
 > **Adını bilmiyorsan tarif et.** · *Built with Bilge / Bilge ile geliştirilmiştir.*
+>
+> **Canlı Ücretsiz Demo (HF Static Space):** https://huggingface.co/spaces/seydieryilmazz/HirdavatBilge · **Veri Seti (HF Dataset):** https://huggingface.co/datasets/seydieryilmazz/HirdavatTR-500
 
 **Hırdavatçıya Ne Diyeceğim?**, adını bilmediğiniz bir hırdavat parçasını günlük Türkçe ile tarif ettiğinizde doğru parçayı bulan, gerekirse en az sayıda akıllı ayırt edici soru soran ve size hırdavatçıda doğrudan söyleyeceğiniz cümleyi veren **sıfır üretici LLM** tabanlı bir anlamsal erişim uygulamasıdır.
 
