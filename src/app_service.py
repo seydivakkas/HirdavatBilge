@@ -194,7 +194,7 @@ class HirdavatAppService:
             media = self.media.resolve(cand.parca_id)
             img_tag = (
                 f'<img src="{media.to_data_uri()}" alt="{html.escape(p["standart_ad"])}" '
-                f'style="width:100%;max-width:290px;border-radius:10px;border:1px solid #e2e8f0;display:block;"/>'
+                f'style="width:100%;max-width:230px;aspect-ratio:1/1;object-fit:cover;border-radius:12px;border:1px solid #e2e8f0;display:block;background:#f8fafc;"/>'
                 if media is not None
                 else ""
             )
@@ -215,7 +215,7 @@ class HirdavatAppService:
                 f'<div style="display:flex;flex-wrap:wrap;gap:16px;padding:16px;margin-bottom:14px;'
                 f'border:2px solid {border_color};border-radius:14px;background:#ffffff;'
                 f'box-shadow:0 1px 3px rgba(15,23,42,0.06);">'
-                f'  <div style="flex:0 0 280px;">{img_tag}</div>'
+                f'  <div style="flex:0 0 230px;">{img_tag}</div>'
                 f'  <div style="flex:1 1 320px;min-width:260px;">'
                 f'    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">'
                 f'      <span style="font-size:12px;font-weight:700;color:#0F766E;background:#CCFBF1;padding:3px 10px;border-radius:999px;">'
@@ -247,7 +247,7 @@ class HirdavatAppService:
             media = self.media.resolve(p["id"])
             img = (
                 f'<img src="{media.to_data_uri()}" alt="{html.escape(p["standart_ad"])}" '
-                f'style="width:100%;border-radius:8px;border:1px solid #e2e8f0;"/>'
+                f'style="width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:10px;border:1px solid #e2e8f0;background:#f8fafc;"/>'
                 if media
                 else ""
             )

@@ -91,18 +91,28 @@ def build_static_space(out_dir: Path) -> None:
     bundle_text = json.dumps(bundle, ensure_ascii=False, separators=(",", ":"))
     bundle_path.write_text(bundle_text, encoding="utf-8")
 
-    # 500 SVG kartını kopyala
+    # 500 SVG kartını ve mevcut gerçek fotoğrafları (.webp) kopyala
     svg_count = 0
     for svg_file in sorted(svg_src_dir.glob("*.svg")):
         shutil.copy2(svg_file, svg_out / svg_file.name)
         svg_count += 1
+
+    photo_src_dir = ROOT / "assets" / "photos"
+    photo_out = out_dir / "assets" / "photos"
+    photo_out.mkdir(parents=True, exist_ok=True)
+    photo_count = 0
+    if photo_src_dir.exists():
+        for ext in ("*.webp", "*.png", "*.jpg", "*.jpeg"):
+            for img_file in sorted(photo_src_dir.glob(ext)):
+                shutil.copy2(img_file, photo_out / img_file.name)
+                photo_count += 1
 
     # Lisans dosyasını kopyala
     shutil.copy2(ROOT / "LICENSE", out_dir / "LICENSE")
 
     size_kb = bundle_path.stat().st_size / 1024.0
     print(f"[STATIC] bundle -> {bundle_path} ({size_kb:.1f} KB, {len(clean_parts)} parts, {len(tarif_part_indices)} index tarifs)")
-    print(f"[STATIC] SVGs copied -> {svg_count}")
+    print(f"[STATIC] Photos copied -> {photo_count} | SVGs copied -> {svg_count}")
 
 
 def main() -> None:

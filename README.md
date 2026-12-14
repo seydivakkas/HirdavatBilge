@@ -27,7 +27,7 @@ short_description: Adını bilmiyorsan tarif et. BİLGE 1B + BM25 + IG (500 par�
 - **BİLGE Embedding 1B (`BILGEM-AI/Bilge-embedding-1B`)**: TÜBİTAK BİLGEM'in Türkçe odaklı 2048 boyutlu çift yönlü gömme modeliyle çift katmanlı (500 katalog + 3.500 `index` tarif) kosinüs araması.
 - **Türkçe Okapi BM25 + RRF Hibrit Arama**: Eklemeli Türkçe gövdeleme, ASCII katlama ve ölçü koruması (`1/2`, `3/4`, `35 mm`) ile milisaniye düzeyinde hibrit sıralama.
 - **Information Gain Ayırt Edici Sorular**: Güven eşiği düştüğünde veya ilk iki aday sık karıştırılan parçalarsa Shannon entropisini en çok azaltan soruyu sorar.
-- **500 Parça Görseli**: 500/500 telifsiz teknik SVG kartı + `assets/photos/<ID>.webp` bırakıldığında otomatik fotoğraf önceliği.
+- **500 Parça Görseli**: 500/500 gerçek ürün fotoğrafı (`assets/photos/<ID>.webp`, 512×512 WebP) öncelikli gösterim + 500 teknik SVG yedek kartı (`assets/svg/<ID>.svg`).
 
 ## Hızlı Başlangıç (Yerel)
 

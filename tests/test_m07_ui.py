@@ -33,7 +33,15 @@ def run_tests(db_path: Path, assets_dir: Path, bm25_path: Path, manifest_path: P
         assert st.session is not None and len(st.session.candidates) >= 3
         html_out = svc.render_results_html(st, top_k=3)
         assert "Hırdavatçıya Ne Diyeceksin?" in html_out
-        assert "data:image/svg+xml;base64," in html_out
+        assert any(
+            prefix in html_out
+            for prefix in (
+                "data:image/webp;base64,",
+                "data:image/png;base64,",
+                "data:image/jpeg;base64,",
+                "data:image/svg+xml;base64,",
+            )
+        )
 
     # 3. Belirsiz sorgu -> IG sorusu -> cevaplama -> daraltma akışı
     st_amb = svc.search_and_init("kapı lastiği arıyorum soğuk geliyor")

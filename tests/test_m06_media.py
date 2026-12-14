@@ -44,7 +44,8 @@ def run_tests(db_path: Path, assets_dir: Path, manifest_path: Path, prompts_path
     # 4. Gerçek fotoğraf önceliği (override) testi
     with tempfile.TemporaryDirectory() as tmp:
         t_assets = Path(tmp) / "assets"
-        shutil.copytree(assets_dir, t_assets)
+        shutil.copytree(assets_dir / "svg", t_assets / "svg")
+        (t_assets / "photos").mkdir(parents=True, exist_ok=True)
         t_db = Path(tmp) / "test.db"
         shutil.copy2(db_path, t_db)
         t_manifest = Path(tmp) / "image_manifest.json"
